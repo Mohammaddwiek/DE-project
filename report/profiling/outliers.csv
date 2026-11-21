@@ -1,0 +1,66 @@
+name,value,column,method
+Bangladesh,169828911.0,population,iqr
+Brazil,214211951.0,population,iqr
+China,1404890000.0,population,iqr
+Colombia,53399171.0,population,iqr
+DRC,116452000.0,population,iqr
+Egypt,108613296.0,population,iqr
+Ethiopia,111652998.0,population,iqr
+France,69081996.0,population,iqr
+Germany,83298787.0,population,iqr
+India,1429404000.0,population,iqr
+Indonesia,288315089.0,population,iqr
+Iran,87134000.0,population,iqr
+Italy,58943673.0,population,iqr
+Japan,122650000.0,population,iqr
+Kenya,54227015.0,population,iqr
+Mexico,131231919.0,population,iqr
+Myanmar,51375327.0,population,iqr
+Nigeria,223800000.0,population,iqr
+Pakistan,241499431.0,population,iqr
+Philippines,114849400.0,population,iqr
+Russia,146028325.0,population,iqr
+South Africa,63015904.0,population,iqr
+South Korea,51106229.0,population,iqr
+Sudan,53282719.0,population,iqr
+Tanzania,70038850.0,population,iqr
+Thailand,70250751.0,population,iqr
+Turkey,86092168.0,population,iqr
+United Kingdom,66912637.0,population,iqr
+United States,341784857.0,population,iqr
+Vietnam,102300000.0,population,iqr
+Algeria,2381741.0,area_km2,iqr
+Angola,1246700.0,area_km2,iqr
+Antarctica,14000000.0,area_km2,iqr
+Argentina,2780400.0,area_km2,iqr
+Australia,7692024.0,area_km2,iqr
+Bolivia,1098581.0,area_km2,iqr
+Brazil,8515767.0,area_km2,iqr
+Canada,9984670.0,area_km2,iqr
+Chad,1284000.0,area_km2,iqr
+China,9706961.0,area_km2,iqr
+Colombia,1141748.0,area_km2,iqr
+DRC,2344858.0,area_km2,iqr
+Egypt,1002450.0,area_km2,iqr
+Ethiopia,1104300.0,area_km2,iqr
+Greenland,2166086.0,area_km2,iqr
+India,3287590.0,area_km2,iqr
+Indonesia,1904569.0,area_km2,iqr
+Iran,1648195.0,area_km2,iqr
+Kazakhstan,2724900.0,area_km2,iqr
+Libya,1759540.0,area_km2,iqr
+Mali,1240192.0,area_km2,iqr
+Mauritania,1030700.0,area_km2,iqr
+Mexico,1964375.0,area_km2,iqr
+Mongolia,1564110.0,area_km2,iqr
+Niger,1267000.0,area_km2,iqr
+Nigeria,923768.0,area_km2,iqr
+Pakistan,881912.0,area_km2,iqr
+Peru,1285216.0,area_km2,iqr
+Russia,17098242.0,area_km2,iqr
+Saudi Arabia,2149690.0,area_km2,iqr
+South Africa,1221037.0,area_km2,iqr
+Sudan,1886068.0,area_km2,iqr
+Tanzania,945087.0,area_km2,iqr
+United States,9372610.0,area_km2,iqr
+Venezuela,916445.0,area_km2,iqr
