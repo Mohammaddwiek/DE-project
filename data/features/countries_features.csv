@@ -1,0 +1,255 @@
+name,alpha_2,alpha_3,region,subregion,population,area_km2,capital,capital_count,languages,language_count,currencies,currency_count,borders,border_count,has_iso_code,subregion_filled,is_uninhabited,density_per_km2,pop_outlier_iqr,area_outlier_iqr,latitude,log_area,distance_from_equator,is_multilingual,has_land_border,population_size,region_population_share
+Abkhazia,,,Asia,Western Asia,244236,8665.0,Sukhumi,1,Abkhaz; Russian,2,RUB,1,GEO; RUS,2,False,False,False,28.19,False,False,43.0,3.9378,43.0,True,True,Small,0.0051
+Afghanistan,AF,AFG,Asia,Southern Asia,43844000,652230.0,Kabul,1,Dari; Pashto; Turkmen,3,AFN,1,IRN; PAK; TKM; UZB; TJK; CHN,6,True,False,False,67.22,False,False,33.0,5.8144,33.0,True,True,Large,0.9233
+Albania,AL,ALB,Europe,Southeast Europe,2335930,28748.0,Tirana,1,Albanian,1,ALL,1,MNE; GRC; MKD; UNK,4,True,False,False,81.26,False,False,41.0,4.4586,41.0,False,True,Medium,0.3163
+Algeria,DZ,DZA,Africa,Northern Africa,47400000,2381741.0,Algiers,1,Arabic,1,DZD,1,TUN; LBY; NER; ESH; MRT; MLI; MAR,7,True,False,False,19.9,False,True,28.0,6.3769,28.0,False,True,Large,3.1816
+American Samoa,AS,ASM,Oceania,Polynesia,43268,199.0,Pago Pago,1,English; Samoan,2,USD,1,No borders,0,True,False,False,217.43,False,False,-14.33333333,2.2989,14.33333333,True,False,Small,0.0899
+Andorra,AD,AND,Europe,Southern Europe,90105,468.0,Andorra la Vella,1,Catalan,1,EUR,1,FRA; ESP,2,True,False,False,192.53,False,False,42.5,2.6702,42.5,False,True,Small,0.0122
+Angola,AO,AGO,Africa,Middle Africa,38778554,1246700.0,Luanda,1,Portuguese,1,AOA,1,COG; COD; ZMB; NAM,4,True,False,False,31.1,False,True,-12.5,6.0958,12.5,False,True,Large,2.6029
+Anguilla,AI,AIA,Americas,Caribbean,16010,91.0,The Valley,1,English,1,XCD,1,No borders,0,True,False,False,175.93,False,False,18.25,1.959,18.25,False,False,Small,0.0015
+Antarctica,AQ,ATA,Antarctic,Antarctic,1300,14000000.0,No capital,0,No languages,0,No currency,0,No borders,0,True,True,False,0.0,False,True,-90.0,7.1461,90.0,False,False,Small,75.0577
+Antigua and Barbuda,AG,ATG,Americas,Caribbean,106365,442.0,Saint John's,1,English,1,XCD,1,No borders,0,True,False,False,240.64,False,False,17.05,2.6454,17.05,False,False,Small,0.0102
+Argentina,AR,ARG,Americas,South America,46466688,2780400.0,Buenos Aires,1,Guarani; Spanish,2,ARS,1,BOL; BRA; CHL; PRY; URY,5,True,False,False,16.71,False,True,-34.0,6.4441,34.0,True,True,Large,4.4377
+Armenia,AM,ARM,Asia,Western Asia,3103900,29743.0,Yerevan,1,Armenian,1,AMD,1,AZE; GEO; IRN; TUR,4,True,False,False,104.36,False,False,40.0,4.4734,40.0,False,True,Medium,0.0654
+Aruba,AW,ABW,Americas,Caribbean,110625,180.0,Oranjestad,1,Dutch; Papiamento,2,AWG,1,No borders,0,True,False,False,614.58,False,False,12.5,2.2553,12.5,True,False,Small,0.0106
+Australia,AU,AUS,Oceania,Australia and New Zealand,27921150,7692024.0,Canberra,1,English,1,AUD,1,No borders,0,True,False,False,3.63,False,True,-27.0,6.886,27.0,False,False,Large,57.9893
+Austria,AT,AUT,Europe,Central Europe,9217573,83871.0,Vienna,1,German,1,EUR,1,CZE; DEU; HUN; ITA; LIE; SVK; SVN; CHE,8,True,False,False,109.9,False,False,47.33333333,4.9236,47.33333333,False,True,Medium,1.2482
+Azerbaijan,AZ,AZE,Asia,Western Asia,10273450,86600.0,Baku,1,Azerbaijani,1,AZN,1,ARM; GEO; IRN; RUS; TUR,5,True,False,False,118.63,False,False,40.5,4.9375,40.5,False,True,Large,0.2164
+Bahamas,BS,BHS,Americas,Caribbean,398165,13943.0,Nassau,1,English,1,BSD; USD,2,No borders,0,True,False,False,28.56,False,False,25.0343,4.1444,25.0343,False,False,Small,0.038
+Bahrain,BH,BHR,Asia,Western Asia,1603260,765.0,Manama,1,Arabic,1,BHD,1,No borders,0,True,False,False,2095.76,False,False,26.0,2.8837,26.0,False,False,Medium,0.0338
+Bangladesh,BD,BGD,Asia,Southern Asia,169828911,147570.0,Dhaka,1,Bengali,1,BDT,1,MMR; IND,2,True,False,False,1150.84,True,False,24.0,5.169,24.0,False,True,Very Large,3.5766
+Barbados,BB,BRB,Americas,Caribbean,261692,430.0,Bridgetown,1,English,1,BBD,1,No borders,0,True,False,False,608.59,False,False,13.16666666,2.6335,13.16666666,False,False,Small,0.025
+Belarus,BY,BLR,Europe,Eastern Europe,9056080,207600.0,Minsk,1,Belarusian; Russian,2,BYN,1,LVA; LTU; POL; RUS; UKR,5,True,False,False,43.62,False,False,53.0,5.3172,53.0,True,True,Medium,1.2263
+Belgium,BE,BEL,Europe,Western Europe,11942772,30528.0,Brussels,1,German; French; Dutch,3,EUR,1,FRA; DEU; LUX; NLD,4,True,False,False,391.21,False,False,50.83333333,4.4847,50.83333333,True,True,Large,1.6172
+Belize,BZ,BLZ,Americas,Central America,418982,22966.0,Belmopan,1,Belize Kriol; English; Spanish,3,BZD,1,GTM; MEX,2,True,False,False,18.24,False,False,17.25,4.3611,17.25,True,True,Small,0.04
+Benin,BJ,BEN,Africa,Western Africa,13551992,112622.0,Porto-Novo,1,French,1,XOF,1,BFA; NER; NGA; TGO,4,True,False,False,120.33,False,False,9.5,5.0516,9.5,False,True,Large,0.9096
+Bermuda,BM,BMU,Americas,North America,64055,54.0,Hamilton,1,English,1,BMD,1,No borders,0,True,False,False,1186.2,False,False,32.33333333,1.7324,32.33333333,False,False,Small,0.0061
+Bhutan,BT,BTN,Asia,Southern Asia,790718,38394.0,Thimphu,1,Dzongkha,1,BTN; INR,2,CHN; IND,2,True,False,False,20.59,False,False,27.5,4.5843,27.5,False,True,Small,0.0167
+Bolivia,BO,BOL,Americas,South America,11365333,1098581.0,Sucre; La Paz,2,Aymara; Guarani; Quechua; Spanish,4,BOB,1,ARG; BRA; CHL; PRY; PER,5,True,False,False,10.35,False,True,-17.0,6.0408,17.0,True,True,Large,1.0854
+Bosnia and Herzegovina,BA,BIH,Europe,Southeast Europe,3412000,51209.0,Sarajevo,1,Bosnian; Croatian; Serbian,3,BAM,1,HRV; MNE; SRB,3,True,False,False,66.63,False,False,44.0,4.7093,44.0,True,True,Medium,0.462
+Botswana,BW,BWA,Africa,Southern Africa,2515633,582000.0,Gaborone,1,English; Tswana,2,BWP,1,NAM; ZAF; ZMB; ZWE,4,True,False,False,4.32,False,False,-22.0,5.7649,22.0,True,True,Medium,0.1689
+Bouvet Island,BV,BVT,Antarctic,Antarctic,0,49.0,No capital,0,Norwegian,1,No currency,0,No borders,0,True,True,True,0.0,False,False,-54.4208,1.6902,54.4208,False,False,Small,0.0
+Brazil,BR,BRA,Americas,South America,214211951,8515767.0,Brasília,1,Portuguese,1,BRL,1,ARG; BOL; COL; GUF; GUY; PRY; PER; SUR; URY; VEN,10,True,False,False,25.15,True,True,-10.0,6.9302,10.0,False,True,Very Large,20.4579
+British Indian Ocean Territory,IO,IOT,Africa,Eastern Africa,2000,60.0,Diego Garcia,1,English,1,USD,1,No borders,0,True,False,False,33.33,False,False,-6.0,1.7782,6.0,False,False,Small,0.0001
+British Virgin Islands,VG,VGB,Americas,Caribbean,38984,151.0,Road Town,1,English,1,USD,1,No borders,0,True,False,False,258.17,False,False,18.431383,2.179,18.431383,False,False,Small,0.0037
+Brunei,BN,BRN,Asia,South-Eastern Asia,458600,5765.0,Bandar Seri Begawan,1,Malay,1,BND; SGD,2,MYS,1,True,False,False,79.55,False,False,4.5,3.7608,4.5,False,True,Small,0.0097
+Bulgaria,BG,BGR,Europe,Southeast Europe,6423207,110879.0,Sofia,1,Bulgarian,1,EUR,1,GRC; MKD; ROU; SRB; TUR,5,True,False,False,57.93,False,False,43.0,5.0448,43.0,False,True,Medium,0.8698
+Burkina Faso,BF,BFA,Africa,Western Africa,22489126,272967.0,Ouagadougou,1,French,1,XOF,1,BEN; CIV; GHA; MLI; NER; TGO,6,True,False,False,82.39,False,False,13.0,5.4361,13.0,False,True,Large,1.5095
+Burundi,BI,BDI,Africa,Eastern Africa,12332788,27834.0,Gitega,1,French; Rundi,2,BIF,1,COD; RWA; TZA,3,True,False,False,443.08,False,False,-3.5,4.4446,3.5,True,True,Large,0.8278
+Cabo Verde,CV,CPV,Africa,Western Africa,491233,4033.0,Praia,1,Portuguese,1,CVE,1,No borders,0,True,False,False,121.8,False,False,16.5388,3.6056,16.5388,False,False,Small,0.033
+Cambodia,KH,KHM,Asia,South-Eastern Asia,17816143,181035.0,Phnom Penh,1,Khmer,1,KHR; USD,2,LAO; THA; VNM,3,True,False,False,98.41,False,False,13.0,5.2578,13.0,False,True,Large,0.3752
+Cameroon,CM,CMR,Africa,Middle Africa,29442327,475442.0,Yaoundé,1,English; French,2,XAF,1,CAF; TCD; COG; GNQ; GAB; NGA,6,True,False,False,61.93,False,False,6.0,5.6771,6.0,True,True,Large,1.9762
+Canada,CA,CAN,Americas,North America,41798407,9984670.0,Ottawa,1,English; French,2,CAD,1,USA,1,True,False,False,4.19,False,True,60.0,6.9993,60.0,True,True,Large,3.9919
+Caribbean Netherlands,BQ,BES,Americas,Caribbean,31980,328.0,Kralendijk,1,English; Dutch; Papiamento,3,USD,1,No borders,0,True,False,False,97.5,False,False,12.18,2.5159,12.18,True,False,Small,0.0031
+Cayman Islands,KY,CYM,Americas,Caribbean,90577,264.0,George Town,1,English,1,KYD,1,No borders,0,True,False,False,343.09,False,False,19.3133,2.4216,19.3133,False,False,Small,0.0087
+Central African Republic,CF,CAF,Africa,Middle Africa,5513282,622984.0,Bangui,1,French; Sango,2,XAF,1,CMR; TCD; COD; COG; SSD; SDN,6,True,False,False,8.85,False,False,7.0,5.7945,7.0,True,True,Medium,0.3701
+Chad,TD,TCD,Africa,Middle Africa,20031602,1284000.0,N'Djamena,1,Arabic; French,2,XAF,1,CMR; CAF; LBY; NER; NGA; SDN,6,True,False,False,15.6,False,True,15.0,6.1086,15.0,True,True,Large,1.3446
+Chile,CL,CHL,Americas,South America,20150948,756102.0,Santiago,1,Spanish,1,CLP,1,ARG; BOL; PER,3,True,False,False,26.65,False,False,-30.0,5.8786,30.0,False,True,Large,1.9245
+China,CN,CHN,Asia,Eastern Asia,1404890000,9706961.0,Beijing,1,Chinese,1,CNY,1,AFG; BTN; MMR; HKG; IND; KAZ; NPL; PRK; KGZ; LAO; MAC; MNG; PAK; RUS; TJK; VNM,16,True,False,False,144.73,True,True,35.0,6.9871,35.0,False,True,Very Large,29.5868
+Christmas Island,CX,CXR,Oceania,Australia and New Zealand,1692,135.0,Flying Fish Cove,1,English,1,AUD,1,No borders,0,True,False,False,12.53,False,False,-10.5,2.1303,10.5,False,False,Small,0.0035
+Cocos (Keeling) Islands,CC,CCK,Oceania,Australia and New Zealand,593,14.0,West Island,1,English,1,AUD,1,No borders,0,True,False,False,42.36,False,False,-12.1642,1.1461,12.1642,False,False,Small,0.0012
+Colombia,CO,COL,Americas,South America,53399171,1141748.0,Bogotá,1,Spanish,1,COP,1,BRA; ECU; PAN; PER; VEN,5,True,False,False,46.77,True,True,4.0,6.0576,4.0,False,True,Large,5.0998
+Comoros,KM,COM,Africa,Eastern Africa,944388,1862.0,Moroni,1,Arabic; French; Ngazidja Comorian,3,KMF,1,No borders,0,True,False,False,507.19,False,False,-12.16666666,3.27,12.16666666,True,False,Small,0.0634
+Congo,CG,COG,Africa,Middle Africa,6332961,342000.0,Brazzaville,1,French; Kongo; Lingala,3,XAF,1,AGO; CMR; CAF; COD; GAB,5,True,False,False,18.52,False,False,-1.0,5.534,1.0,True,True,Medium,0.4251
+Cook Islands,CK,COK,Oceania,Polynesia,15040,236.0,Avarua,1,English; Cook Islands Maori,2,CKD; NZD,2,No borders,0,True,False,False,63.73,False,False,-21.23333333,2.3729,21.23333333,True,False,Small,0.0312
+Costa Rica,CR,CRI,Americas,Central America,5160700,51100.0,San José,1,Spanish,1,CRC,1,NIC; PAN,2,True,False,False,100.99,False,False,10.0,4.7084,10.0,False,True,Medium,0.4929
+Croatia,HR,HRV,Europe,Southeast Europe,3874993,56594.0,Zagreb,1,Croatian,1,EUR,1,BIH; HUN; MNE; SRB; SVN,5,True,False,False,68.47,False,False,45.16666666,4.7528,45.16666666,False,True,Medium,0.5247
+Cuba,CU,CUB,Americas,Caribbean,9434593,109884.0,Havana,1,Spanish,1,CUP,1,No borders,0,True,False,False,85.86,False,False,21.5,5.0409,21.5,False,False,Medium,0.901
+Curaçao,CW,CUW,Americas,Caribbean,155826,444.0,Willemstad,1,English; Dutch; Papiamento,3,XCG,1,No borders,0,True,False,False,350.96,False,False,12.116667,2.6474,12.116667,True,False,Small,0.0149
+Cyprus,CY,CYP,Europe,Southern Europe,983000,9251.0,Nicosia,1,Greek; Turkish,2,EUR,1,No borders,0,True,False,False,106.26,False,False,35.0,3.9662,35.0,True,False,Small,0.1331
+Czechia,CZ,CZE,Europe,Central Europe,10903655,78865.0,Prague,1,Czech; Slovak,2,CZK,1,AUT; DEU; POL; SVK,4,True,False,False,138.26,False,False,49.75,4.8969,49.75,True,True,Large,1.4765
+DRC,CD,COD,Africa,Middle Africa,116452000,2344858.0,Kinshasa,1,French; Kongo; Lingala; Luba-Lulua; Swahili,5,CDF,1,AGO; BDI; CAF; COG; RWA; SSD; TZA; UGA; ZMB,9,True,False,False,49.66,True,True,0.0,6.3701,0.0,True,True,Very Large,7.8166
+Denmark,DK,DNK,Europe,Northern Europe,6038638,43094.0,Copenhagen,1,Danish,1,DKK,1,DEU,1,True,False,False,140.13,False,False,56.0,4.6344,56.0,False,True,Medium,0.8177
+Djibouti,DJ,DJI,Africa,Eastern Africa,1066809,23200.0,Djibouti,1,Arabic; French,2,DJF,1,ERI; ETH; SOM,3,True,False,False,45.98,False,False,11.5,4.3655,11.5,True,True,Medium,0.0716
+Dominica,DM,DMA,Americas,Caribbean,65431,751.0,Roseau,1,English,1,XCD,1,No borders,0,True,False,False,87.13,False,False,15.41666666,2.8756,15.41666666,False,False,Small,0.0062
+Dominican Republic,DO,DOM,Americas,Caribbean,11532151,48671.0,Santo Domingo,1,Spanish,1,DOP,1,HTI,1,True,False,False,236.94,False,False,19.0,4.6873,19.0,False,True,Large,1.1014
+Ecuador,EC,ECU,Americas,South America,18135478,276841.0,Quito,1,Spanish,1,USD,1,COL; PER,2,True,False,False,65.51,False,False,-2.0,5.4422,2.0,False,True,Large,1.732
+Egypt,EG,EGY,Africa,Northern Africa,108613296,1002450.0,Cairo,1,Arabic,1,EGP,1,ISR; LBY; PSE; SDN,4,True,False,False,108.35,True,True,27.0,6.0011,27.0,False,True,Very Large,7.2904
+El Salvador,SV,SLV,Americas,Central America,6029976,21041.0,San Salvador,1,Spanish,1,USD,1,GTM; HND,2,True,False,False,286.58,False,False,13.83333333,4.3231,13.83333333,False,True,Medium,0.5759
+Equatorial Guinea,GQ,GNQ,Africa,Middle Africa,1795834,28051.0,Malabo,1,French; Portuguese; Spanish,3,XAF,1,CMR; GAB,2,True,False,False,64.02,False,False,2.0,4.4479,2.0,True,True,Medium,0.1205
+Eritrea,ER,ERI,Africa,Eastern Africa,3682669,117600.0,Asmara,1,Arabic; English; Tigrinya,3,ERN,1,DJI; ETH; SDN,3,True,False,False,31.32,False,False,15.0,5.0704,15.0,True,True,Medium,0.2472
+Estonia,EE,EST,Europe,Northern Europe,1360745,45227.0,Tallinn,1,Estonian,1,EUR,1,LVA; RUS,2,True,False,False,30.09,False,False,59.0,4.6554,59.0,False,True,Medium,0.1843
+Eswatini,SZ,SWZ,Africa,Southern Africa,1235549,17364.0,Mbabane; Lobamba,2,English; Swazi,2,SZL; ZAR,2,MOZ; ZAF,2,True,False,False,71.16,False,False,-26.5,4.2396,26.5,True,True,Medium,0.0829
+Ethiopia,ET,ETH,Africa,Eastern Africa,111652998,1104300.0,Addis Ababa,1,Amharic,1,ETB,1,DJI; ERI; KEN; SOM; SSD; SDN,6,True,False,False,101.11,True,True,8.0,6.0431,8.0,False,True,Very Large,7.4944
+Falkland Islands,FK,FLK,Americas,South America,3662,12173.0,Stanley,1,English,1,FKP,1,No borders,0,True,False,False,0.3,False,False,-51.75,4.0854,51.75,False,False,Small,0.0003
+Faroe Islands,FO,FRO,Europe,Northern Europe,56210,1393.0,Tórshavn,1,Danish; Faroese,2,DKK; FOK,2,No borders,0,True,False,False,40.35,False,False,62.0,3.144,62.0,True,False,Small,0.0076
+Fiji,FJ,FJI,Oceania,Melanesia,902623,18272.0,Suva,1,English; Fijian; Fiji Hindi,3,FJD,1,No borders,0,True,False,False,49.4,False,False,-17.7134,4.2618,17.7134,True,False,Small,1.8747
+Finland,FI,FIN,Europe,Northern Europe,5659324,338424.0,Helsinki,1,Finnish; Swedish,2,EUR,1,NOR; SWE; RUS,3,True,False,False,16.72,False,False,64.0,5.5295,64.0,True,True,Medium,0.7663
+France,FR,FRA,Europe,Western Europe,69081996,551695.0,Paris,1,French,1,EUR,1,AND; BEL; DEU; ITA; LUX; MCO; ESP; CHE,8,True,False,False,125.22,True,False,46.0,5.7417,46.0,False,True,Large,9.3545
+French Guiana,GF,GUF,Americas,South America,254541,83534.0,Cayenne,1,French,1,EUR,1,BRA; SUR,2,True,False,False,3.05,False,False,4.0,4.9219,4.0,False,True,Small,0.0243
+French Polynesia,PF,PYF,Oceania,Polynesia,278786,4167.0,Papeetē,1,French,1,XPF,1,No borders,0,True,False,False,66.9,False,False,-17.6797,3.6198,17.6797,False,False,Small,0.579
+French Southern and Antarctic Lands,TF,ATF,Antarctic,Antarctic,400,7747.0,Port-aux-Français,1,French,1,EUR,1,No borders,0,True,True,False,0.05,False,False,-49.25,3.8891,49.25,False,False,Small,23.0947
+Gabon,GA,GAB,Africa,Middle Africa,2469296,267668.0,Libreville,1,French,1,XAF,1,CMR; COG; GNQ,3,True,False,False,9.23,False,False,-1.0,5.4276,1.0,False,True,Medium,0.1657
+Gambia,GM,GMB,Africa,Western Africa,2422712,10689.0,Banjul,1,English,1,GMD,1,SEN,1,True,False,False,226.65,False,False,13.46666666,4.0289,13.46666666,False,True,Medium,0.1626
+Georgia,GE,GEO,Asia,Western Asia,3657000,69700.0,Tbilisi,1,Georgian,1,GEL,1,ARM; AZE; RUS; TUR,4,True,False,False,52.47,False,False,42.0,4.8432,42.0,False,True,Medium,0.077
+Germany,DE,DEU,Europe,Western Europe,83298787,357114.0,Berlin,1,German,1,EUR,1,AUT; BEL; CZE; DNK; FRA; LUX; NLD; POL; CHE,9,True,False,False,233.26,True,False,51.0,5.5528,51.0,False,True,Large,11.2797
+Ghana,GH,GHA,Africa,Western Africa,34378768,238533.0,Accra,1,English,1,GHS,1,BFA; CIV; TGO,3,True,False,False,144.13,False,False,8.0,5.3775,8.0,False,True,Large,2.3076
+Gibraltar,GI,GIB,Europe,Southern Europe,38196,6.0,Gibraltar,1,English,1,GIP,1,ESP,1,True,False,False,6366.0,False,False,36.13333333,0.7782,36.13333333,False,True,Small,0.0052
+Greece,GR,GRC,Europe,Southern Europe,10372335,131990.0,Athens,1,Greek,1,EUR,1,ALB; BGR; TUR; MKD,4,True,False,False,78.58,False,False,39.0,5.1205,39.0,False,True,Large,1.4045
+Greenland,GL,GRL,Americas,North America,56945,2166086.0,Nuuk,1,Greenlandic,1,DKK,1,No borders,0,True,False,False,0.03,False,True,72.0,6.3357,72.0,False,False,Small,0.0054
+Grenada,GD,GRD,Americas,Caribbean,109021,344.0,St. George's,1,English,1,XCD,1,No borders,0,True,False,False,316.92,False,False,12.11666666,2.5366,12.11666666,False,False,Small,0.0104
+Guadeloupe,GP,GLP,Americas,Caribbean,400132,1628.0,Basse-Terre,1,French,1,EUR,1,No borders,0,True,False,False,245.78,False,False,16.25,3.2117,16.25,False,False,Small,0.0382
+Guam,GU,GUM,Oceania,Micronesia,153836,549.0,Hagåtña,1,Chamorro; English; Spanish,3,USD,1,No borders,0,True,False,False,280.21,False,False,13.46666666,2.7396,13.46666666,True,False,Small,0.3195
+Guatemala,GT,GTM,Americas,Central America,18406359,108889.0,Guatemala City,1,Spanish,1,GTQ,1,BLZ; SLV; HND; MEX,4,True,False,False,169.04,False,False,15.5,5.037,15.5,False,True,Large,1.7579
+Guernsey,GG,GGY,Europe,Northern Europe,64781,78.0,St. Peter Port,1,English; French; Norman,3,GBP; GGP,2,No borders,0,True,False,False,830.53,False,False,49.46666666,1.8921,49.46666666,True,False,Small,0.0088
+Guinea,GN,GIN,Africa,Western Africa,17521167,245857.0,Conakry,1,French,1,GNF,1,CIV; GNB; LBR; MLI; SEN; SLE,6,True,False,False,71.27,False,False,11.0,5.3907,11.0,False,True,Large,1.1761
+Guinea-Bissau,GW,GNB,Africa,Western Africa,1890252,36125.0,Bissau,1,Portuguese; Upper Guinea Crioulo,2,XOF,1,GIN; SEN,2,True,False,False,52.33,False,False,12.0,4.5578,12.0,True,True,Medium,0.1269
+Guyana,GY,GUY,Americas,South America,956044,214969.0,Georgetown,1,English,1,GYD,1,BRA; SUR; VEN,3,True,False,False,4.45,False,False,5.0,5.3324,5.0,False,True,Small,0.0913
+Haiti,HT,HTI,Americas,Caribbean,11867032,27750.0,Port-au-Prince,1,French; Haitian Creole,2,HTG,1,DOM,1,True,False,False,427.64,False,False,19.0,4.4433,19.0,True,True,Large,1.1333
+Heard Island and McDonald Islands,HM,HMD,Antarctic,Antarctic,0,412.0,No capital,0,English,1,No currency,0,No borders,0,True,True,True,0.0,False,False,-53.0818,2.6149,53.0818,False,False,Small,0.0
+Honduras,HN,HND,Americas,Central America,10186738,112492.0,Tegucigalpa,1,Spanish,1,HNL,1,GTM; SLV; NIC,3,True,False,False,90.56,False,False,15.0,5.0511,15.0,False,True,Large,0.9729
+Hong Kong,HK,HKG,Asia,Eastern Asia,7498100,1104.0,City of Victoria,1,English; Chinese,2,HKD,1,CHN,1,True,False,False,6791.76,False,False,22.267,3.043,22.267,True,True,Medium,0.1579
+Hungary,HU,HUN,Europe,Central Europe,9488428,93028.0,Budapest,1,Hungarian,1,HUF,1,AUT; HRV; ROU; SRB; SVK; SVN; UKR,7,True,False,False,102.0,False,False,47.0,4.9686,47.0,False,True,Medium,1.2848
+Iceland,IS,ISL,Europe,Northern Europe,396500,103000.0,Reykjavik,1,Icelandic,1,ISK,1,No borders,0,True,False,False,3.85,False,False,65.0,5.0128,65.0,False,False,Small,0.0537
+India,IN,IND,Asia,Southern Asia,1429404000,3287590.0,New Delhi,1,English; Hindi; Tamil,3,INR,1,BGD; BTN; MMR; CHN; NPL; PAK,6,True,False,False,434.79,True,True,20.0,6.5169,20.0,True,True,Very Large,30.103
+Indonesia,ID,IDN,Asia,South-Eastern Asia,288315089,1904569.0,Jakarta,1,Indonesian,1,IDR,1,TLS; MYS; PNG,3,True,False,False,151.38,True,True,-5.0,6.2798,5.0,False,True,Very Large,6.0719
+Iran,IR,IRN,Asia,Southern Asia,87134000,1648195.0,Tehran,1,Persian,1,IRR,1,AFG; ARM; AZE; IRQ; PAK; TUR; TKM,7,True,False,False,52.87,True,True,32.0,6.217,32.0,False,True,Large,1.835
+Iraq,IQ,IRQ,Asia,Western Asia,46118793,438317.0,Baghdad,1,Arabic; Aramaic; Central Kurdish,3,IQD,1,IRN; JOR; KWT; SAU; SYR; TUR,6,True,False,False,105.22,False,False,33.0,5.6418,33.0,True,True,Large,0.9713
+Ireland,IE,IRL,Europe,Northern Europe,5525600,70273.0,Dublin,1,English; Irish,2,EUR,1,GBR,1,True,False,False,78.63,False,False,53.0,4.8468,53.0,True,True,Medium,0.7482
+Isle of Man,IM,IMN,Europe,Northern Europe,84523,572.0,Douglas,1,English; Manx,2,GBP; IMP,2,No borders,0,True,False,False,147.77,False,False,54.25,2.7574,54.25,True,False,Small,0.0114
+Israel,IL,ISR,Asia,Western Asia,10305000,20770.0,Jerusalem,1,Arabic; Hebrew,2,ILS,1,EGY; JOR; LBN; PSE; SYR,5,True,False,False,496.15,False,False,31.47,4.3174,31.47,True,True,Large,0.217
+Italy,IT,ITA,Europe,Southern Europe,58943673,301336.0,Rome,1,Italian; Catalan,2,EUR,1,AUT; FRA; SMR; SVN; CHE; VAT,6,True,False,False,195.61,True,False,42.83333333,5.4791,42.83333333,True,True,Large,7.9817
+Ivory Coast,CI,CIV,Africa,Western Africa,33293101,322463.0,Yamoussoukro,1,French,1,XOF,1,BFA; GHA; GIN; LBR; MLI,5,True,False,False,103.25,False,False,8.0,5.5085,8.0,False,True,Large,2.2347
+Jamaica,JM,JAM,Americas,Caribbean,2774538,10991.0,Kingston,1,English; Jamaican Patois,2,JMD,1,No borders,0,True,False,False,252.44,False,False,18.25,4.041,18.25,True,False,Medium,0.265
+Japan,JP,JPN,Asia,Eastern Asia,122650000,377930.0,Tokyo,1,Japanese,1,JPY,1,No borders,0,True,False,False,324.53,True,False,36.0,5.5774,36.0,False,False,Very Large,2.583
+Jersey,JE,JEY,Europe,Northern Europe,104540,116.0,Saint Helier,1,English; French; Norman,3,GBP; JEP,2,No borders,0,True,False,False,901.21,False,False,49.25,2.0645,49.25,True,False,Small,0.0142
+Jordan,JO,JOR,Asia,Western Asia,11937000,89342.0,Amman,1,Arabic,1,JOD,1,IRQ; ISR; PSE; SAU; SYR,5,True,False,False,133.61,False,False,31.0,4.9511,31.0,False,True,Large,0.2514
+Kazakhstan,KZ,KAZ,Asia,Central Asia,20618796,2724900.0,Astana,1,Kazakh; Russian,2,KZT,1,CHN; KGZ; RUS; TKM; UZB,5,True,False,False,7.57,False,True,48.0196,6.4354,48.0196,True,True,Large,0.4342
+Kenya,KE,KEN,Africa,Eastern Africa,54227015,580367.0,Nairobi,1,English; Swahili,2,KES,1,ETH; SOM; SSD; TZA; UGA,5,True,False,False,93.44,True,False,1.0,5.7637,1.0,True,True,Large,3.6399
+Kiribati,KI,KIR,Oceania,Micronesia,120740,811.0,South Tarawa,1,English; Gilbertese,2,AUD; KID,2,No borders,0,True,False,False,148.88,False,False,1.41666666,2.909,1.41666666,True,False,Small,0.2508
+Kosovo,XK,UNK,Europe,Southeast Europe,1582322,10908.0,Pristina,1,Albanian; Serbian,2,EUR,1,ALB; MKD; MNE; SRB,4,True,False,False,145.06,False,False,42.666667,4.0377,42.666667,True,True,Medium,0.2143
+Kuwait,KW,KWT,Asia,Western Asia,4881254,17818.0,Kuwait City,1,Arabic,1,KWD,1,IRQ; SAU,2,True,False,False,273.95,False,False,29.5,4.2509,29.5,False,True,Medium,0.1028
+Kyrgyzstan,KG,KGZ,Asia,Central Asia,7404300,199951.0,Bishkek,1,Kyrgyz; Russian,2,KGS,1,CHN; KAZ; TJK; UZB,4,True,False,False,37.03,False,False,41.0,5.3009,41.0,True,True,Medium,0.1559
+Laos,LA,LAO,Asia,South-Eastern Asia,7745000,236800.0,Vientiane,1,Lao,1,LAK,1,MMR; KHM; CHN; THA; VNM,5,True,False,False,32.71,False,False,18.0,5.3744,18.0,False,True,Medium,0.1631
+Latvia,LV,LVA,Europe,Northern Europe,1832100,64559.0,Riga,1,Latvian,1,EUR,1,BLR; EST; LTU; RUS,4,True,False,False,28.38,False,False,57.0,4.81,57.0,False,True,Medium,0.2481
+Lebanon,LB,LBN,Asia,Western Asia,5895466,10452.0,Beirut,1,Arabic; French,2,LBP,1,ISR; SYR,2,True,False,False,564.05,False,False,33.83333333,4.0192,33.83333333,True,True,Medium,0.1242
+Lesotho,LS,LSO,Africa,Southern Africa,2116427,30355.0,Maseru,1,English; Sotho,2,LSL; ZAR,2,ZAF,1,True,False,False,69.72,False,False,-29.5,4.4822,29.5,True,True,Medium,0.1421
+Liberia,LR,LBR,Africa,Western Africa,5248621,111369.0,Monrovia,1,English,1,LRD,1,GIN; CIV; SLE,3,True,False,False,47.13,False,False,6.5,5.0468,6.5,False,True,Medium,0.3523
+Libya,LY,LBY,Africa,Northern Africa,7539852,1759540.0,Tripoli,1,Arabic,1,LYD,1,DZA; TCD; EGY; NER; SDN; TUN,6,True,False,False,4.29,False,True,25.0,6.2454,25.0,False,True,Medium,0.5061
+Liechtenstein,LI,LIE,Europe,Western Europe,41228,160.0,Vaduz,1,German,1,CHF,1,AUT; CHE,2,True,False,False,257.68,False,False,47.26666666,2.2041,47.26666666,False,True,Small,0.0056
+Lithuania,LT,LTU,Europe,Northern Europe,2887761,65300.0,Vilnius,1,Lithuanian,1,EUR,1,BLR; LVA; POL; RUS,4,True,False,False,44.22,False,False,56.0,4.8149,56.0,False,True,Medium,0.391
+Luxembourg,LU,LUX,Europe,Western Europe,690959,2586.0,Luxembourg,1,German; French; Luxembourgish,3,EUR,1,BEL; FRA; DEU,3,True,False,False,267.19,False,False,49.75,3.4126,49.75,True,True,Small,0.0936
+Macau,MO,MAC,Asia,Eastern Asia,686500,30.0,No capital,0,Portuguese; Chinese,2,MOP,1,CHN,1,True,False,False,22883.33,False,False,22.16666666,1.4771,22.16666666,True,True,Small,0.0145
+Madagascar,MG,MDG,Africa,Eastern Africa,32658977,587041.0,Antananarivo,1,French; Malagasy,2,MGA,1,No borders,0,True,False,False,55.63,False,False,-20.0,5.7687,20.0,True,False,Large,2.1922
+Malawi,MW,MWI,Africa,Eastern Africa,21201635,118484.0,Lilongwe,1,English; Chichewa,2,MWK,1,MOZ; TZA; ZMB,3,True,False,False,178.94,False,False,-13.5,5.0737,13.5,True,True,Large,1.4231
+Malaysia,MY,MYS,Asia,South-Eastern Asia,34389400,330803.0,Kuala Lumpur,1,English; Malay,2,MYR,1,BRN; IDN; THA,3,True,False,False,103.96,False,False,2.5,5.5196,2.5,True,True,Large,0.7242
+Maldives,MV,MDV,Asia,Southern Asia,515132,300.0,Malé,1,Divehi,1,MVR,1,No borders,0,True,False,False,1717.11,False,False,3.25,2.4771,3.25,False,False,Small,0.0108
+Mali,ML,MLI,Africa,Western Africa,23929000,1240192.0,Bamako,1,French,1,XOF,1,DZA; BFA; GIN; CIV; MRT; NER; SEN,7,True,False,False,19.29,False,True,17.0,6.0935,17.0,False,True,Large,1.6062
+Malta,MT,MLT,Europe,Southern Europe,588254,316.0,Valletta,1,English; Maltese,2,EUR,1,No borders,0,True,False,False,1861.56,False,False,35.9375,2.4997,35.9375,True,False,Small,0.0797
+Marshall Islands,MH,MHL,Oceania,Micronesia,37548,181.0,Majuro,1,English; Marshallese,2,USD,1,No borders,0,True,False,False,207.45,False,False,9.0,2.2577,9.0,True,False,Small,0.078
+Martinique,MQ,MTQ,Americas,Caribbean,378243,1128.0,Fort-de-France,1,French,1,EUR,1,No borders,0,True,False,False,335.32,False,False,14.666667,3.0523,14.666667,False,False,Small,0.0361
+Mauritania,MR,MRT,Africa,Western Africa,4927532,1030700.0,Nouakchott,1,Arabic,1,MRU,1,DZA; MLI; SEN; ESH,4,True,False,False,4.78,False,True,20.0,6.0131,20.0,False,True,Medium,0.3307
+Mauritius,MU,MUS,Africa,Eastern Africa,1240316,2040.0,Port Louis,1,English; French; Mauritian Creole,3,MUR,1,No borders,0,True,False,False,608.0,False,False,-20.28333333,3.3096,20.28333333,True,False,Medium,0.0833
+Mayotte,YT,MYT,Africa,Eastern Africa,226915,374.0,Mamoudzou,1,French,1,EUR,1,No borders,0,True,False,False,606.72,False,False,-12.83333333,2.5729,12.83333333,False,False,Small,0.0152
+Mexico,MX,MEX,Americas,North America,131231919,1964375.0,Mexico City,1,Spanish,1,MXN,1,BLZ; GTM; USA,3,True,False,False,66.81,True,True,23.0,6.2932,23.0,False,True,Very Large,12.5331
+Micronesia,FM,FSM,Oceania,Micronesia,75817,702.0,Palikir,1,English,1,USD,1,No borders,0,True,False,False,108.0,False,False,6.91666666,2.8463,6.91666666,False,False,Small,0.1575
+Moldova,MD,MDA,Europe,Eastern Europe,2365600,33846.0,Chișinău,1,Romanian,1,MDL,1,ROU; UKR,2,True,False,False,69.89,False,False,47.0,4.5295,47.0,False,True,Medium,0.3203
+Monaco,MC,MCO,Europe,Western Europe,38857,2.02,Monaco,1,French,1,EUR,1,FRA,1,True,False,False,19236.14,False,False,43.73333333,0.3054,43.73333333,False,True,Small,0.0053
+Mongolia,MN,MNG,Asia,Eastern Asia,3591120,1564110.0,Ulan Bator,1,Mongolian,1,MNT,1,CHN; RUS,2,True,False,False,2.3,False,True,46.0,6.1943,46.0,False,True,Medium,0.0756
+Montenegro,ME,MNE,Europe,Southeast Europe,622902,13812.0,Podgorica,1,Montenegrin,1,EUR,1,ALB; BIH; HRV; UNK; SRB,5,True,False,False,45.1,False,False,42.5,4.1403,42.5,False,True,Small,0.0843
+Montserrat,MS,MSR,Americas,Caribbean,4386,102.0,Plymouth,1,English,1,XCD,1,No borders,0,True,False,False,43.0,False,False,16.75,2.0086,16.75,False,False,Small,0.0004
+Morocco,MA,MAR,Africa,Northern Africa,37254695,446550.0,Rabat,1,Arabic; Standard Moroccan Tamazight,2,MAD,1,DZA; ESH; ESP,3,True,False,False,83.43,False,False,32.0,5.6499,32.0,True,True,Large,2.5006
+Mozambique,MZ,MOZ,Africa,Eastern Africa,34958973,801590.0,Maputo,1,Portuguese,1,MZN,1,MWI; ZAF; SWZ; TZA; ZMB; ZWE,6,True,False,False,43.61,False,False,-18.25,5.904,18.25,False,True,Large,2.3465
+Myanmar,MM,MMR,Asia,South-Eastern Asia,51375327,676578.0,Naypyidaw,1,Burmese,1,MMK,1,BGD; CHN; IND; LAO; THA,5,True,False,False,75.93,True,False,22.0,5.8303,22.0,False,True,Large,1.082
+Namibia,NA,NAM,Africa,Southern Africa,3022401,825615.0,Windhoek,1,Afrikaans; German; English; Herero; Hai‖om; Kwangali; Lozi; Ndonga; Tswana,9,NAD; ZAR,2,AGO; BWA; ZAF; ZMB,4,True,False,False,3.66,False,False,-22.0,5.9168,22.0,True,True,Medium,0.2029
+Naoero,NR,NRU,Oceania,Micronesia,11680,21.0,Yaren,1,English; Nauruan,2,AUD,1,No borders,0,True,False,False,556.19,False,False,-0.53333333,1.3222,0.53333333,True,False,Small,0.0243
+Nepal,NP,NPL,Asia,Southern Asia,30034040,147181.0,Kathmandu,1,Nepali,1,NPR,1,CHN; IND,2,True,False,False,204.06,False,False,28.0,5.1679,28.0,False,True,Large,0.6325
+Netherlands,NL,NLD,Europe,Western Europe,18171612,41850.0,Amsterdam,1,Dutch,1,EUR,1,BEL; DEU,2,True,False,False,434.21,False,False,52.5,4.6217,52.5,False,True,Large,2.4607
+New Caledonia,NC,NCL,Oceania,Melanesia,264596,18575.0,Nouméa,1,French,1,XPF,1,No borders,0,True,False,False,14.24,False,False,-21.5,4.2689,21.5,False,False,Small,0.5495
+New Zealand,NZ,NZL,Oceania,Australia and New Zealand,4993923,270467.0,Wellington,1,English; Maori; New Zealand Sign Language,3,NZD,1,No borders,0,True,False,False,18.46,False,False,-41.0,5.4321,41.0,True,False,Medium,10.3719
+Nicaragua,NI,NIC,Americas,Central America,6874748,130373.0,Managua,1,Spanish,1,NIO,1,CRI; HND,2,True,False,False,52.73,False,False,13.0,5.1152,13.0,False,True,Medium,0.6566
+Niger,NE,NER,Africa,Western Africa,27522750,1267000.0,Niamey,1,French,1,XOF,1,DZA; BEN; BFA; TCD; LBY; MLI; NGA,7,True,False,False,21.72,False,True,16.0,6.1028,16.0,False,True,Large,1.8474
+Nigeria,NG,NGA,Africa,Western Africa,223800000,923768.0,Abuja,1,English,1,NGN,1,BEN; CMR; TCD; NER,4,True,False,False,242.27,True,True,10.0,5.9656,10.0,False,True,Very Large,15.022
+Niue,NU,NIU,Oceania,Polynesia,1681,260.0,Alofi,1,English; Niuean,2,NZD,1,No borders,0,True,False,False,6.47,False,False,-19.03333333,2.415,19.03333333,True,False,Small,0.0035
+Norfolk Island,NF,NFK,Oceania,Australia and New Zealand,2188,36.0,Kingston,1,English; Norfuk,2,AUD,1,No borders,0,True,False,False,60.78,False,False,-29.03333333,1.5563,29.03333333,True,False,Small,0.0045
+North Korea,KP,PRK,Asia,Eastern Asia,25950000,120538.0,Pyongyang,1,Korean,1,KPW,1,CHN; KOR; RUS,3,True,False,False,215.28,False,False,40.0,5.0811,40.0,False,True,Large,0.5465
+North Macedonia,MK,MKD,Europe,Southeast Europe,1836713,25713.0,Skopje,1,Macedonian,1,MKD,1,ALB; BGR; GRC; UNK; SRB,5,True,False,False,71.43,False,False,41.83333333,4.4102,41.83333333,False,True,Medium,0.2487
+Northern Cyprus,,,Europe,Southern Europe,382836,3355.0,North Nicosia,1,Turkish,1,TRY,1,CYP,1,False,False,False,114.11,False,False,35.2,3.5257,35.2,False,True,Small,0.0518
+Northern Mariana Islands,MP,MNP,Oceania,Micronesia,46078,464.0,Saipan,1,Carolinian; Chamorro; English,3,USD,1,No borders,0,True,False,False,99.31,False,False,15.2,2.6665,15.2,True,False,Small,0.0957
+Norway,NO,NOR,Europe,Northern Europe,5636904,323802.0,Oslo,1,Norwegian Nynorsk; Norwegian Bokmål; Northern Sami; Lule Sami; Southern Sami,5,NOK,1,FIN; SWE; RUS,3,True,False,False,17.41,False,False,62.0,5.5103,62.0,True,True,Medium,0.7633
+Oman,OM,OMN,Asia,Western Asia,5398645,309500.0,Muscat,1,Arabic,1,OMR,1,SAU; ARE; YEM,3,True,False,False,17.44,False,False,21.0,5.4907,21.0,False,True,Medium,0.1137
+Pakistan,PK,PAK,Asia,Southern Asia,241499431,881912.0,Islamabad,1,English; Urdu,2,PKR,1,AFG; CHN; IND; IRN,4,True,False,False,273.84,True,True,30.0,5.9454,30.0,True,True,Very Large,5.0859
+Palau,PW,PLW,Oceania,Micronesia,16733,459.0,Ngerulmud,1,English; Palauan,2,USD,1,No borders,0,True,False,False,36.46,False,False,7.5,2.6618,7.5,True,False,Small,0.0348
+Palestine,PS,PSE,Asia,Western Asia,5557096,6220.0,Ramallah; Jerusalem,2,Arabic,1,EGP; ILS; JOD,3,ISR; EGY; JOR,3,True,False,False,893.42,False,False,31.9,3.7938,31.9,False,True,Medium,0.117
+Panama,PA,PAN,Americas,Central America,4064780,75417.0,Panama City,1,Spanish,1,PAB; USD,2,COL; CRI,2,True,False,False,53.9,False,False,9.0,4.8775,9.0,False,True,Medium,0.3882
+Papua New Guinea,PG,PNG,Oceania,Melanesia,11781559,462840.0,Port Moresby,1,English; Hiri Motu; Tok Pisin,3,PGK,1,IDN,1,True,False,False,25.45,False,False,-6.0,5.6654,6.0,True,True,Large,24.4691
+Paraguay,PY,PRY,Americas,South America,6109644,406752.0,Asunción,1,Guarani; Spanish,2,PYG,1,ARG; BOL; BRA,3,True,False,False,15.02,False,False,-23.0,5.6093,23.0,True,True,Medium,0.5835
+Peru,PE,PER,Americas,South America,34157732,1285216.0,Lima,1,Aymara; Quechua; Spanish,3,PEN,1,BOL; BRA; CHL; COL; ECU,5,True,False,False,26.58,False,True,-10.0,6.109,10.0,True,True,Large,3.2622
+Philippines,PH,PHL,Asia,South-Eastern Asia,114849400,342353.0,Manila,1,English; Filipino,2,PHP,1,No borders,0,True,False,False,335.47,True,False,13.0,5.5345,13.0,True,False,Very Large,2.4187
+Pitcairn Islands,PN,PCN,Oceania,Polynesia,35,47.0,Adamstown,1,English,1,NZD,1,No borders,0,True,False,False,0.74,False,False,-25.06666666,1.6721,25.06666666,False,False,Small,0.0001
+Poland,PL,POL,Europe,Central Europe,37232000,312679.0,Warsaw,1,Polish,1,PLN,1,BLR; CZE; DEU; LTU; RUS; SVK; UKR,7,True,False,False,119.07,False,False,52.0,5.4951,52.0,False,True,Large,5.0417
+Portugal,PT,PRT,Europe,Southern Europe,11424031,92090.0,Lisbon,1,Portuguese,1,EUR,1,ESP,1,True,False,False,124.05,False,False,39.5,4.9642,39.5,False,True,Large,1.547
+Puerto Rico,PR,PRI,Americas,Caribbean,3184195,8870.0,San Juan,1,English; Spanish,2,USD,1,No borders,0,True,False,False,358.98,False,False,18.25,3.9479,18.25,True,False,Medium,0.3041
+Qatar,QA,QAT,Asia,Western Asia,3370611,11586.0,Doha,1,Arabic,1,QAR,1,SAU,1,True,False,False,290.92,False,False,25.5,4.0639,25.5,False,True,Medium,0.071
+Romania,RO,ROU,Europe,Southeast Europe,19041322,238391.0,Bucharest,1,Romanian,1,RON,1,BGR; HUN; MDA; SRB; UKR,5,True,False,False,79.87,False,False,46.0,5.3773,46.0,False,True,Large,2.5784
+Russia,RU,RUS,Europe,Eastern Europe,146028325,17098242.0,Moscow,1,Russian,1,RUB,1,AZE; BLR; CHN; EST; FIN; GEO; KAZ; PRK; LVA; LTU; MNG; NOR; POL; UKR,14,True,False,False,8.54,True,True,60.0,7.233,60.0,False,True,Very Large,19.774
+Rwanda,RW,RWA,Africa,Eastern Africa,14418145,26338.0,Kigali,1,English; French; Kinyarwanda,3,RWF,1,BDI; COD; TZA; UGA,4,True,False,False,547.43,False,False,-2.0,4.4206,2.0,True,True,Large,0.9678
+Réunion,RE,REU,Africa,Eastern Africa,840974,2511.0,Saint-Denis,1,French,1,EUR,1,No borders,0,True,False,False,334.92,False,False,-21.15,3.3998,21.15,False,False,Small,0.0564
+Saint Barthélemy,BL,BLM,Americas,Caribbean,4255,21.0,Gustavia,1,French,1,EUR,1,No borders,0,True,False,False,202.62,False,False,18.5,1.3222,18.5,False,False,Small,0.0004
+"Saint Helena, Ascension and Tristan da Cunha",SH,SHN,Africa,Western Africa,53192,394.0,Jamestown,1,English,1,GBP; SHP,2,No borders,0,True,False,False,135.01,False,False,-15.95,2.5955,15.95,False,False,Small,0.0036
+Saint Kitts and Nevis,KN,KNA,Americas,Caribbean,54338,261.0,Basseterre,1,English,1,XCD,1,No borders,0,True,False,False,208.19,False,False,17.33333333,2.4166,17.33333333,False,False,Small,0.0052
+Saint Lucia,LC,LCA,Americas,Caribbean,184100,616.0,Castries,1,English,1,XCD,1,No borders,0,True,False,False,298.86,False,False,13.88333333,2.7896,13.88333333,False,False,Small,0.0176
+Saint Martin,MF,MAF,Americas,Caribbean,38659,53.0,Marigot,1,French,1,EUR,1,SXM,1,True,False,False,729.42,False,False,18.0708,1.7243,18.0708,False,True,Small,0.0037
+Saint Pierre and Miquelon,PM,SPM,Americas,North America,5819,242.0,Saint-Pierre,1,French,1,EUR,1,No borders,0,True,False,False,24.05,False,False,46.83333333,2.3838,46.83333333,False,False,Small,0.0006
+Saint Vincent and the Grenadines,VC,VCT,Americas,Caribbean,109296,389.0,Kingstown,1,English,1,XCD,1,No borders,0,True,False,False,280.97,False,False,13.25,2.5899,13.25,False,False,Small,0.0104
+Samoa,WS,WSM,Oceania,Polynesia,205557,2842.0,Apia,1,English; Samoan,2,WST,1,No borders,0,True,False,False,72.33,False,False,-13.58333333,3.4536,13.58333333,True,False,Small,0.4269
+San Marino,SM,SMR,Europe,Southern Europe,34172,61.0,City of San Marino,1,Italian,1,EUR,1,ITA,1,True,False,False,560.2,False,False,43.76666666,1.7853,43.76666666,False,True,Small,0.0046
+Saudi Arabia,SA,SAU,Asia,Western Asia,35325004,2149690.0,Riyadh,1,Arabic,1,SAR,1,IRQ; JOR; KWT; OMN; QAT; ARE; YEM,7,True,False,False,16.43,False,True,25.0,6.3324,25.0,False,True,Large,0.7439
+Senegal,SN,SEN,Africa,Western Africa,19575061,196722.0,Dakar,1,French,1,XOF,1,GMB; GIN; GNB; MLI; MRT,5,True,False,False,99.51,False,False,14.0,5.2939,14.0,False,True,Large,1.3139
+Serbia,RS,SRB,Europe,Southeast Europe,6532019,88361.0,Belgrade,1,Serbian,1,RSD,1,BIH; BGR; HRV; HUN; UNK; MKD; MNE; ROU,8,True,False,False,73.92,False,False,44.0,4.9463,44.0,False,True,Medium,0.8845
+Seychelles,SC,SYC,Africa,Eastern Africa,123565,452.0,Victoria,1,Seychellois Creole; English; French,3,SCR,1,No borders,0,True,False,False,273.37,False,False,-4.58333333,2.6551,4.58333333,True,False,Small,0.0083
+Sierra Leone,SL,SLE,Africa,Western Africa,8460512,71740.0,Freetown,1,English,1,SLE,1,GIN; LBR,2,True,False,False,117.93,False,False,8.5,4.8558,8.5,False,True,Medium,0.5679
+Singapore,SG,SGP,Asia,South-Eastern Asia,6208500,710.0,Singapore,1,English; Chinese; Malay; Tamil,4,SGD,1,No borders,0,True,False,False,8744.37,False,False,1.36666666,2.8513,1.36666666,True,False,Medium,0.1308
+Sint Maarten,SX,SXM,Americas,Caribbean,58477,34.0,Philipsburg,1,English; French; Dutch,3,XCG,1,MAF,1,True,False,False,1719.91,False,False,18.033333,1.5315,18.033333,True,True,Small,0.0056
+Slovakia,SK,SVK,Europe,Central Europe,5403009,49037.0,Bratislava,1,Slovak,1,EUR,1,AUT; CZE; HUN; POL; UKR,5,True,False,False,110.18,False,False,48.66666666,4.6905,48.66666666,False,True,Medium,0.7316
+Slovenia,SI,SVN,Europe,Central Europe,2136385,20273.0,Ljubljana,1,Slovenian,1,EUR,1,AUT; HRV; ITA; HUN,4,True,False,False,105.38,False,False,46.11666666,4.3069,46.11666666,False,True,Medium,0.2893
+Solomon Islands,SB,SLB,Oceania,Melanesia,828857,28896.0,Honiara,1,English,1,SBD,1,No borders,0,True,False,False,28.68,False,False,-8.0,4.4608,8.0,False,False,Small,1.7214
+Somalia,SO,SOM,Africa,Eastern Africa,20305907,637657.0,Mogadishu,1,Arabic; Somali,2,SOS,1,DJI; ETH; KEN,3,True,False,False,31.84,False,False,10.0,5.8046,10.0,True,True,Large,1.363
+Somaliland,,,Africa,Eastern Africa,4914100,137600.0,Hargeisa,1,Somali; Arabic; English,3,SLSH,1,DJI; ETH; SOM,3,False,False,False,35.71,False,False,9.5,5.1386,9.5,True,True,Medium,0.3298
+South Africa,ZA,ZAF,Africa,Southern Africa,63015904,1221037.0,Pretoria; Cape Town; Bloemfontein,3,Afrikaans; English; Southern Ndebele; Northern Sotho; Sotho; Swazi; Tswana; Tsonga; Venda; Xhosa; Zulu,11,ZAR,1,BWA; LSO; MOZ; NAM; SWZ; ZWE,6,True,False,False,51.61,True,True,-29.0,6.0867,29.0,True,True,Large,4.2298
+South Georgia,GS,SGS,Antarctic,Antarctic,32,3903.0,King Edward Point,1,English,1,GBP,1,No borders,0,True,True,False,0.01,False,False,-54.5,3.5914,54.5,False,False,Small,1.8476
+South Korea,KR,KOR,Asia,Eastern Asia,51106229,100210.0,Seoul,1,Korean,1,KRW,1,PRK,1,True,False,False,509.99,True,False,37.0,5.0009,37.0,False,True,Large,1.0763
+South Ossetia,,,Asia,Western Asia,56520,3900.0,Tskhinvali,1,Ossetic; Russian,2,RUB,1,GEO; RUS,2,False,False,False,14.49,False,False,42.4,3.5911,42.4,True,True,Small,0.0012
+South Sudan,SS,SSD,Africa,Middle Africa,12703714,619745.0,Juba,1,English,1,SSP,1,CAF; COD; ETH; KEN; SDN; UGA,6,True,False,False,20.5,False,False,7.0,5.7922,7.0,False,True,Large,0.8527
+Spain,ES,ESP,Europe,Southern Europe,49801559,505992.0,Madrid,1,Spanish; Catalan; Basque; Galician; Aranese,5,EUR,1,AND; FRA; GIB; PRT; MAR,5,True,False,False,98.42,False,False,40.0,5.7041,40.0,True,True,Large,6.7437
+Sri Lanka,LK,LKA,Asia,Southern Asia,21756000,65610.0,Sri Jayawardenepura Kotte,1,Sinhala; Tamil,2,LKR,1,No borders,0,True,False,False,331.6,False,False,7.0,4.817,7.0,True,False,Large,0.4582
+Sudan,SD,SDN,Africa,Northern Africa,53282719,1886068.0,Khartoum,1,Arabic; English,2,SDG,1,CAF; TCD; EGY; ERI; ETH; LBY; SSD,7,True,False,False,28.25,True,True,15.0,6.2756,15.0,True,True,Large,3.5765
+Suriname,SR,SUR,Americas,South America,616500,163820.0,Paramaribo,1,Dutch,1,SRD,1,BRA; GUF; GUY,3,True,False,False,3.76,False,False,4.0,5.2144,4.0,False,True,Small,0.0589
+Svalbard and Jan Mayen,SJ,SJM,Europe,Northern Europe,2562,61399.0,Longyearbyen,1,Norwegian,1,NOK,1,No borders,0,True,False,False,0.04,False,False,78.0,4.7882,78.0,False,False,Small,0.0003
+Sweden,SE,SWE,Europe,Northern Europe,10621103,450295.0,Stockholm,1,Swedish,1,SEK,1,FIN; NOR,2,True,False,False,23.59,False,False,62.0,5.6535,62.0,False,True,Large,1.4382
+Switzerland,CH,CHE,Europe,Western Europe,9154896,41284.0,Bern,1,French; Swiss German; Italian; Romansh,4,CHF,1,AUT; FRA; ITA; LIE; DEU,5,True,False,False,221.75,False,False,47.0,4.6158,47.0,True,True,Medium,1.2397
+Syria,SY,SYR,Asia,Western Asia,26472497,185180.0,Damascus,1,Arabic,1,SYP,1,IRQ; ISR; JOR; LBN; TUR,5,True,False,False,142.96,False,False,35.0,5.2676,35.0,False,True,Large,0.5575
+São Tomé and Príncipe,ST,STP,Africa,Middle Africa,220372,964.0,São Tomé,1,Portuguese,1,STN,1,No borders,0,True,False,False,228.6,False,False,1.0,2.9841,1.0,False,False,Small,0.0148
+Taiwan,TW,TWN,Asia,Eastern Asia,23224721,36193.0,Taipei,1,Chinese,1,TWD,1,No borders,0,True,False,False,641.69,False,False,23.5,4.5586,23.5,False,False,Large,0.4891
+Tajikistan,TJ,TJK,Asia,Central Asia,10721000,143100.0,Dushanbe,1,Russian; Tajik,2,TJS,1,AFG; CHN; KGZ; UZB,4,True,False,False,74.92,False,False,39.0,5.1556,39.0,True,True,Large,0.2258
+Tanzania,TZ,TZA,Africa,Eastern Africa,70038850,945087.0,Dodoma,1,English; Swahili,2,TZS,1,BDI; COD; KEN; MWI; MOZ; RWA; UGA; ZMB,8,True,False,False,74.11,True,True,-6.0,5.9755,6.0,True,True,Large,4.7012
+Thailand,TH,THA,Asia,South-Eastern Asia,70250751,513120.0,Bangkok,1,Thai,1,THB,1,MMR; KHM; LAO; MYS,4,True,False,False,136.91,True,False,15.0,5.7102,15.0,False,True,Large,1.4795
+Timor-Leste,TL,TLS,Asia,South-Eastern Asia,1409452,14874.0,Dili,1,Portuguese; Tetum,2,USD,1,IDN,1,True,False,False,94.76,False,False,-8.83333333,4.1724,8.83333333,True,True,Medium,0.0297
+Togo,TG,TGO,Africa,Western Africa,8095498,56785.0,Lomé,1,French,1,XOF,1,BEN; BFA; GHA,3,True,False,False,142.56,False,False,8.0,4.7542,8.0,False,True,Medium,0.5434
+Tokelau,TK,TKL,Oceania,Polynesia,1411,12.0,Fakaofo,1,English; Samoan; Tokelauan,3,NZD,1,No borders,0,True,False,False,117.58,False,False,-9.0,1.0792,9.0,True,False,Small,0.0029
+Tonga,TO,TON,Oceania,Polynesia,100179,747.0,Nuku'alofa,1,English; Tongan,2,TOP,1,No borders,0,True,False,False,134.11,False,False,-20.0,2.8733,20.0,True,False,Small,0.2081
+Trinidad and Tobago,TT,TTO,Americas,Caribbean,1512779,5130.0,Port of Spain,1,English,1,TTD,1,No borders,0,True,False,False,294.89,False,False,10.6918,3.7101,10.6918,False,False,Medium,0.1445
+Tunisia,TN,TUN,Africa,Northern Africa,11992843,163610.0,Tunis,1,Arabic,1,TND,1,DZA; LBY,2,True,False,False,73.3,False,False,34.0,5.2138,34.0,False,True,Large,0.805
+Turkey,TR,TUR,Asia,Western Asia,86092168,783562.0,Ankara,1,Turkish,1,TRY,1,ARM; AZE; BGR; GEO; GRC; IRN; IRQ; SYR,8,True,False,False,109.87,True,False,39.0,5.8941,39.0,False,True,Large,1.8131
+Turkmenistan,TM,TKM,Asia,Central Asia,7057841,488100.0,Ashgabat,1,Russian; Turkmen,2,TMT,1,AFG; IRN; KAZ; UZB,4,True,False,False,14.46,False,False,40.0,5.6885,40.0,True,True,Medium,0.1486
+Turks and Caicos Islands,TC,TCA,Americas,Caribbean,50828,948.0,Cockburn Town,1,English,1,USD,1,No borders,0,True,False,False,53.62,False,False,21.75,2.9768,21.75,False,False,Small,0.0049
+Tuvalu,TV,TUV,Oceania,Polynesia,10643,26.0,Funafuti,1,English; Tuvaluan,2,AUD; TVD,2,No borders,0,True,False,False,409.35,False,False,-8.0,1.415,8.0,True,False,Small,0.0221
+Uganda,UG,UGA,Africa,Eastern Africa,45905417,241550.0,Kampala,1,English; Swahili,2,UGX,1,COD; KEN; RWA; SSD; TZA,5,True,False,False,190.05,False,False,1.0,5.383,1.0,True,True,Large,3.0813
+Ukraine,UA,UKR,Europe,Eastern Europe,28700000,603500.0,Kyiv,1,Ukrainian,1,UAH,1,BLR; HUN; MDA; POL; ROU; RUS; SVK,7,True,False,False,47.56,False,False,49.0,5.7807,49.0,False,True,Large,3.8863
+United Arab Emirates,AE,ARE,Asia,Western Asia,11027129,83600.0,Abu Dhabi,1,Arabic,1,AED,1,OMN; SAU,2,True,False,False,131.9,False,False,24.0,4.9222,24.0,False,True,Large,0.2322
+United Kingdom,GB,GBR,Europe,Northern Europe,66912637,242900.0,London,1,English,1,GBP,1,IRL,1,True,False,False,275.47,True,False,54.0,5.3854,54.0,False,True,Large,9.0608
+United States,US,USA,Americas,North America,341784857,9372610.0,"Washington, D.C.",1,English,1,USD,1,CAN; MEX,2,True,False,False,36.47,True,True,38.0,6.9719,38.0,False,True,Very Large,32.6415
+United States Minor Outlying Islands,UM,UMI,Americas,North America,300,34.2,No capital,0,English,1,USD,1,No borders,0,True,False,False,8.77,False,False,19.3,1.534,19.3,False,False,Small,0.0
+United States Virgin Islands,VI,VIR,Americas,Caribbean,87146,347.0,Charlotte Amalie,1,English,1,USD,1,No borders,0,True,False,False,251.14,False,False,18.35,2.5403,18.35,False,False,Small,0.0083
+Uruguay,UY,URY,Americas,South America,3480601,181034.0,Montevideo,1,Spanish,1,UYU,1,ARG; BRA,2,True,False,False,19.23,False,False,-33.0,5.2578,33.0,False,True,Medium,0.3324
+Uzbekistan,UZ,UZB,Asia,Central Asia,39047321,447400.0,Tashkent,1,Russian; Uzbek,2,UZS,1,AFG; KAZ; KGZ; TJK; TKM,5,True,False,False,87.28,False,False,41.0,5.6507,41.0,True,True,Large,0.8223
+Vanuatu,VU,VUT,Oceania,Melanesia,321409,12189.0,Port Vila,1,Bislama; English; French,3,VUV,1,No borders,0,True,False,False,26.37,False,False,-16.0,4.086,16.0,True,False,Small,0.6675
+Vatican City,VA,VAT,Europe,Southern Europe,882,0.44,Vatican City,1,Italian; Latin,2,EUR,1,ITA,1,True,False,False,2004.55,False,False,41.9,-0.3565,41.9,True,True,Small,0.0001
+Venezuela,VE,VEN,Americas,South America,28633711,916445.0,Caracas,1,Spanish,1,VES,1,BRA; COL; GUY,3,True,False,False,31.24,False,True,8.0,5.9621,8.0,False,True,Large,2.7346
+Vietnam,VN,VNM,Asia,South-Eastern Asia,102300000,331212.0,Hanoi,1,Vietnamese,1,VND,1,KHM; CHN; LAO,3,True,False,False,308.87,True,False,16.16666666,5.5201,16.16666666,False,True,Very Large,2.1544
+Wallis and Futuna,WF,WLF,Oceania,Polynesia,11151,142.0,Mata-Utu,1,French,1,XPF,1,No borders,0,True,False,False,78.53,False,False,-13.3,2.1523,13.3,False,False,Small,0.0232
+Western Sahara,EH,ESH,Africa,Northern Africa,510713,266000.0,El Aaiún,1,Hassaniya Arabic; Spanish,2,DZD; MAD; MRU,3,DZA; MRT; MAR,3,True,False,False,1.92,False,False,24.5,5.4249,24.5,True,True,Small,0.0343
+Yemen,YE,YEM,Asia,Western Asia,32684503,527968.0,Sana'a,1,Arabic,1,YER,1,OMN; SAU,2,True,False,False,61.91,False,False,15.0,5.7226,15.0,False,True,Large,0.6883
+Zambia,ZM,ZMB,Africa,Eastern Africa,23003214,752612.0,Lusaka,1,English,1,ZMW,1,AGO; BWA; COD; MWI; MOZ; NAM; TZA; ZWE,8,True,False,False,30.56,False,False,-15.0,5.8766,15.0,False,True,Large,1.544
+Zimbabwe,ZW,ZWE,Africa,Southern Africa,16175966,390757.0,Harare,1,Barwe; English; Kalanga; Khoisan languages; Ndau; Northern Ndebele; Chichewa; Shona; Sotho; Tonga (Zambia); Tswana; Tsonga; Venda; Xhosa; Zimbabwean Sign Language,15,USD; ZWG,2,BWA; MOZ; ZAF; ZMB,4,True,False,False,41.4,False,False,-20.0,5.5919,20.0,True,True,Large,1.0858
+Åland Islands,AX,ALA,Europe,Northern Europe,30654,1580.0,Mariehamn,1,Swedish,1,EUR,1,No borders,0,True,False,False,19.4,False,False,60.116667,3.1987,60.116667,False,False,Small,0.0042

@@ -1,0 +1,253 @@
+name,alpha_3,region,population,predicted_population,split
+Abkhazia,,Asia,244236,1405332.0,test
+Afghanistan,AFG,Asia,43844000,61995520.0,train
+Albania,ALB,Europe,2335930,3891940.0,train
+Algeria,DZA,Africa,47400000,25713064.0,train
+American Samoa,ASM,Oceania,43268,18024.0,test
+Andorra,AND,Europe,90105,189003.0,train
+Angola,AGO,Africa,38778554,30118803.0,train
+Anguilla,AIA,Americas,16010,23528.0,train
+Antarctica,ATA,Antarctic,1300,1234.0,train
+Antigua and Barbuda,ATG,Americas,106365,72979.0,train
+Argentina,ARG,Americas,46466688,22747612.0,train
+Armenia,ARM,Asia,3103900,3163591.0,test
+Aruba,ABW,Americas,110625,72108.0,train
+Australia,AUS,Oceania,27921150,7998785.0,train
+Austria,AUT,Europe,9217573,7890646.0,train
+Azerbaijan,AZE,Asia,10273450,6874619.0,train
+Bahamas,BHS,Americas,398165,486410.0,train
+Bahrain,BHR,Asia,1603260,411730.0,train
+Bangladesh,BGD,Asia,169828911,18858805.0,test
+Barbados,BRB,Americas,261692,88438.0,test
+Belarus,BLR,Europe,9056080,11846285.0,train
+Belgium,BEL,Europe,11942772,3365806.0,train
+Belize,BLZ,Americas,418982,1732645.0,train
+Benin,BEN,Africa,13551992,6992440.0,train
+Bermuda,BMU,Americas,64055,7707.0,train
+Bhutan,BTN,Asia,790718,6285967.0,train
+Bolivia,BOL,Americas,11365333,30559370.0,train
+Bosnia and Herzegovina,BIH,Europe,3412000,6369553.0,test
+Botswana,BWA,Africa,2515633,15227311.0,train
+Brazil,BRA,Americas,214211951,189356331.0,test
+British Indian Ocean Territory,IOT,Africa,2000,37597.0,train
+British Virgin Islands,VGB,Americas,38984,32796.0,test
+Brunei,BRN,Asia,458600,5606666.0,train
+Bulgaria,BGR,Europe,6423207,9425901.0,test
+Burkina Faso,BFA,Africa,22489126,12383861.0,test
+Burundi,BDI,Africa,12332788,4915795.0,test
+Cabo Verde,CPV,Africa,491233,363474.0,train
+Cambodia,KHM,Asia,17816143,42671131.0,train
+Cameroon,CMR,Africa,29442327,37271031.0,test
+Canada,CAN,Americas,41798407,9484639.0,test
+Caribbean Netherlands,BES,Americas,31980,110010.0,train
+Cayman Islands,CYM,Americas,90577,45583.0,train
+Central African Republic,CAF,Africa,5513282,42370649.0,train
+Chad,TCD,Africa,20031602,44734965.0,train
+Chile,CHL,Americas,20150948,7036646.0,test
+China,CHN,Asia,1404890000,551482190.0,train
+Christmas Island,CXR,Oceania,1692,12062.0,train
+Cocos (Keeling) Islands,CCK,Oceania,593,2387.0,train
+Colombia,COL,Americas,53399171,44851276.0,train
+Comoros,COM,Africa,944388,387132.0,train
+Congo,COG,Africa,6332961,36057287.0,train
+Cook Islands,COK,Oceania,15040,13908.0,test
+Costa Rica,CRI,Americas,5160700,3111672.0,train
+Croatia,HRV,Europe,3874993,5323204.0,train
+Cuba,CUB,Americas,9434593,2373723.0,train
+Curaçao,CUW,Americas,155826,135423.0,train
+Cyprus,CYP,Europe,983000,2557468.0,train
+Czechia,CZE,Europe,10903655,6774225.0,train
+DRC,COD,Africa,116452000,193727389.0,test
+Denmark,DNK,Europe,6038638,1773443.0,train
+Djibouti,DJI,Africa,1066809,2816760.0,train
+Dominica,DMA,Americas,65431,114042.0,train
+Dominican Republic,DOM,Americas,11532151,1702888.0,test
+Ecuador,ECU,Americas,18135478,15024031.0,train
+Egypt,EGY,Africa,108613296,11839930.0,train
+El Salvador,SLV,Americas,6029976,1388682.0,train
+Equatorial Guinea,GNQ,Africa,1795834,4938502.0,train
+Eritrea,ERI,Africa,3682669,6968507.0,test
+Estonia,EST,Europe,1360745,1689995.0,train
+Eswatini,SWZ,Africa,1235549,945936.0,train
+Ethiopia,ETH,Africa,111652998,41723966.0,train
+Falkland Islands,FLK,Americas,3662,104198.0,train
+Faroe Islands,FRO,Europe,56210,164733.0,train
+Fiji,FJI,Oceania,902623,317159.0,test
+Finland,FIN,Europe,5659324,7702941.0,train
+France,FRA,Europe,69081996,30253177.0,train
+French Guiana,GUF,Americas,254541,6004143.0,train
+French Polynesia,PYF,Oceania,278786,82748.0,train
+French Southern and Antarctic Lands,ATF,Antarctic,400,71.0,test
+Gabon,GAB,Africa,2469296,18327779.0,train
+Gambia,GMB,Africa,2422712,899799.0,train
+Georgia,GEO,Asia,3657000,5043106.0,train
+Germany,DEU,Europe,83298787,18665344.0,train
+Ghana,GHA,Africa,34378768,11598403.0,train
+Gibraltar,GIB,Europe,38196,12993.0,train
+Greece,GRC,Europe,10372335,12136328.0,train
+Greenland,GRL,Americas,56945,1147871.0,train
+Grenada,GRD,Americas,109021,80531.0,train
+Guadeloupe,GLP,Americas,400132,183787.0,train
+Guam,GUM,Oceania,153836,37477.0,train
+Guatemala,GTM,Americas,18406359,4532881.0,train
+Guernsey,GGY,Europe,64781,46444.0,test
+Guinea,GIN,Africa,17521167,12862378.0,train
+Guinea-Bissau,GNB,Africa,1890252,3405822.0,test
+Guyana,GUY,Americas,956044,11683130.0,train
+Haiti,HTI,Americas,11867032,1649737.0,test
+Honduras,HND,Americas,10186738,4386420.0,train
+Hong Kong,HKG,Asia,7498100,992155.0,train
+Hungary,HUN,Europe,9488428,7939281.0,train
+Iceland,ISL,Europe,396500,1805877.0,train
+India,IND,Asia,1429404000,373942060.0,train
+Indonesia,IDN,Asia,288315089,322458199.0,train
+Iran,IRN,Asia,87134000,93822977.0,test
+Iraq,IRQ,Asia,46118793,47407643.0,train
+Ireland,IRL,Europe,5525600,4109627.0,train
+Isle of Man,IMN,Europe,84523,137521.0,train
+Israel,ISR,Asia,10305000,6057670.0,train
+Italy,ITA,Europe,58943673,28702359.0,train
+Ivory Coast,CIV,Africa,33293101,16747457.0,train
+Jamaica,JAM,Americas,2774538,847136.0,train
+Japan,JPN,Asia,122650000,15754621.0,test
+Jersey,JEY,Europe,104540,61435.0,train
+Jordan,JOR,Asia,11937000,11754696.0,train
+Kazakhstan,KAZ,Asia,20618796,66404591.0,train
+Kenya,KEN,Africa,54227015,51528771.0,train
+Kiribati,KIR,Oceania,120740,93750.0,train
+Kosovo,UNK,Europe,1582322,2616497.0,test
+Kuwait,KWT,Asia,4881254,3358935.0,train
+Kyrgyzstan,KGZ,Asia,7404300,15351775.0,train
+Laos,LAO,Asia,7745000,45939278.0,test
+Latvia,LVA,Europe,1832100,2821493.0,test
+Lebanon,LBN,Asia,5895466,2622148.0,train
+Lesotho,LSO,Africa,2116427,1079937.0,train
+Liberia,LBR,Africa,5248621,7524825.0,train
+Libya,LBY,Africa,7539852,22724477.0,train
+Liechtenstein,LIE,Europe,41228,70721.0,train
+Lithuania,LTU,Europe,2887761,3001530.0,train
+Luxembourg,LUX,Europe,690959,621351.0,test
+Macau,MAC,Asia,686500,87478.0,train
+Madagascar,MDG,Africa,32658977,12304376.0,train
+Malawi,MWI,Africa,21201635,7598036.0,train
+Malaysia,MYS,Asia,34389400,160374902.0,train
+Maldives,MDV,Asia,515132,751693.0,train
+Mali,MLI,Africa,23929000,30058247.0,train
+Malta,MLT,Europe,588254,248760.0,train
+Marshall Islands,MHL,Oceania,37548,22578.0,train
+Martinique,MTQ,Americas,378243,156319.0,train
+Mauritania,MRT,Africa,4927532,17633630.0,train
+Mauritius,MUS,Africa,1240316,265090.0,train
+Mayotte,MYT,Africa,226915,89258.0,train
+Mexico,MEX,Americas,131231919,19594289.0,train
+Micronesia,FSM,Oceania,75817,44581.0,train
+Moldova,MDA,Europe,2365600,2664219.0,train
+Monaco,MCO,Europe,38857,4126.0,train
+Mongolia,MNG,Asia,3591120,28144951.0,train
+Montenegro,MNE,Europe,622902,2374253.0,train
+Montserrat,MSR,Americas,4386,27567.0,train
+Morocco,MAR,Africa,37254695,6821395.0,train
+Mozambique,MOZ,Africa,34958973,19276949.0,train
+Myanmar,MMR,Asia,51375327,75112277.0,train
+Namibia,NAM,Africa,3022401,19282433.0,train
+Naoero,NRU,Oceania,11680,8349.0,train
+Nepal,NPL,Asia,30034040,15154707.0,train
+Netherlands,NLD,Europe,18171612,2281658.0,train
+New Caledonia,NCL,Oceania,264596,184474.0,train
+New Zealand,NZL,Oceania,4993923,553015.0,train
+Nicaragua,NIC,Americas,6874748,4976593.0,train
+Niger,NER,Africa,27522750,32195675.0,train
+Nigeria,NGA,Africa,223800000,28173287.0,train
+Niue,NIU,Oceania,1681,16731.0,train
+Norfolk Island,NFK,Oceania,2188,2560.0,test
+North Korea,PRK,Asia,25950000,7496215.0,test
+North Macedonia,MKD,Europe,1836713,3744763.0,train
+Northern Cyprus,,Europe,382836,978060.0,train
+Northern Mariana Islands,MNP,Oceania,46078,30450.0,train
+Norway,NOR,Europe,5636904,8333124.0,train
+Oman,OMN,Asia,5398645,39710273.0,train
+Pakistan,PAK,Asia,241499431,75916857.0,train
+Palau,PLW,Oceania,16733,45899.0,train
+Palestine,PSE,Asia,5557096,1572775.0,train
+Panama,PAN,Americas,4064780,4272668.0,train
+Papua New Guinea,PNG,Oceania,11781559,5757647.0,train
+Paraguay,PRY,Americas,6109644,9580938.0,train
+Peru,PER,Americas,34157732,49667726.0,train
+Philippines,PHL,Asia,114849400,72639975.0,train
+Pitcairn Islands,PCN,Oceania,35,2685.0,train
+Poland,POL,Europe,37232000,13721758.0,train
+Portugal,PRT,Europe,11424031,7246360.0,train
+Puerto Rico,PRI,Americas,3184195,733005.0,train
+Qatar,QAT,Asia,3370611,2874968.0,train
+Romania,ROU,Europe,19041322,13430918.0,test
+Russia,RUS,Europe,146028325,234982466.0,train
+Rwanda,RWA,Africa,14418145,5575541.0,test
+Réunion,REU,Africa,840974,205555.0,train
+Saint Barthélemy,BLM,Americas,4255,8626.0,test
+"Saint Helena, Ascension and Tristan da Cunha",SHN,Africa,53192,78070.0,train
+Saint Kitts and Nevis,KNA,Americas,54338,50358.0,test
+Saint Lucia,LCA,Americas,184100,108425.0,train
+Saint Martin,MAF,Americas,38659,17903.0,test
+Saint Pierre and Miquelon,SPM,Americas,5819,9661.0,train
+Saint Vincent and the Grenadines,VCT,Americas,109296,82270.0,train
+Samoa,WSM,Oceania,205557,112979.0,train
+San Marino,SMR,Europe,34172,41089.0,train
+Saudi Arabia,SAU,Asia,35325004,164097130.0,train
+Senegal,SEN,Africa,19575061,8664612.0,train
+Serbia,SRB,Europe,6532019,9793908.0,train
+Seychelles,SYC,Africa,123565,224600.0,train
+Sierra Leone,SLE,Africa,8460512,4622655.0,train
+Singapore,SGP,Asia,6208500,2108350.0,train
+Sint Maarten,SXM,Americas,58477,18819.0,train
+Slovakia,SVK,Europe,5403009,3996428.0,train
+Slovenia,SVN,Europe,2136385,2329347.0,train
+Solomon Islands,SLB,Oceania,828857,516988.0,train
+Somalia,SOM,Africa,20305907,28611086.0,train
+Somaliland,,Africa,4914100,10440843.0,train
+South Africa,ZAF,Africa,63015904,20233893.0,test
+South Georgia,SGS,Antarctic,32,34.0,train
+South Korea,KOR,Asia,51106229,6610761.0,train
+South Ossetia,,Asia,56520,846985.0,test
+South Sudan,SSD,Africa,12703714,29824557.0,train
+Spain,ESP,Europe,49801559,43750547.0,train
+Sri Lanka,LKA,Asia,21756000,32973909.0,train
+Sudan,SDN,Africa,53282719,62941781.0,train
+Suriname,SUR,Americas,616500,10267400.0,train
+Svalbard and Jan Mayen,SJM,Europe,2562,629283.0,train
+Sweden,SWE,Europe,10621103,6776023.0,train
+Switzerland,CHE,Europe,9154896,5513725.0,test
+Syria,SYR,Asia,26472497,15475245.0,train
+São Tomé and Príncipe,STP,Africa,220372,321343.0,train
+Taiwan,TWN,Asia,23224721,6369821.0,train
+Tajikistan,TJK,Asia,10721000,13651717.0,train
+Tanzania,TZA,Africa,70038850,69810995.0,train
+Thailand,THA,Asia,70250751,83940301.0,train
+Timor-Leste,TLS,Asia,1409452,11896348.0,train
+Togo,TGO,Africa,8095498,4401955.0,train
+Tokelau,TKL,Oceania,1411,3615.0,test
+Tonga,TON,Oceania,100179,32368.0,test
+Trinidad and Tobago,TTO,Americas,1512779,539119.0,test
+Tunisia,TUN,Africa,11992843,2022448.0,train
+Turkey,TUR,Asia,86092168,42170310.0,test
+Turkmenistan,TKM,Asia,7057841,29604668.0,test
+Turks and Caicos Islands,TCA,Americas,50828,94665.0,test
+Tuvalu,TUV,Oceania,10643,6433.0,train
+Uganda,UGA,Africa,45905417,28514251.0,train
+Ukraine,UKR,Europe,28700000,25169193.0,train
+United Arab Emirates,ARE,Asia,11027129,12850329.0,train
+United Kingdom,GBR,Europe,66912637,6351621.0,train
+United States,USA,Americas,341784857,22981524.0,train
+United States Minor Outlying Islands,UMI,Americas,300,11480.0,test
+United States Virgin Islands,VIR,Americas,87146,57760.0,train
+Uruguay,URY,Americas,3480601,2099290.0,train
+Uzbekistan,UZB,Asia,39047321,28697751.0,test
+Vanuatu,VUT,Oceania,321409,264829.0,train
+Vatican City,VAT,Europe,882,2306.0,train
+Venezuela,VEN,Americas,28633711,26421896.0,test
+Vietnam,VNM,Asia,102300000,54026041.0,train
+Wallis and Futuna,WLF,Oceania,11151,10723.0,train
+Western Sahara,ESH,Africa,510713,7222030.0,train
+Yemen,YEM,Asia,32684503,72647489.0,test
+Zambia,ZMB,Africa,23003214,25954918.0,train
+Zimbabwe,ZWE,Africa,16175966,12970398.0,test
+Åland Islands,ALA,Europe,30654,140323.0,test

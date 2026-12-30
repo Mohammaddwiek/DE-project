@@ -2,7 +2,7 @@
 
 A data engineering project by **Mohammad Dwiek** and **Maen Hirzallah**.
 
-We download data about every country and territory from the [REST Countries API](https://restcountries.com) (v5), flatten the nested JSON into a table, profile and clean it, and visualize the results.
+We download data about every country and territory from the [REST Countries API](https://restcountries.com) (v5), flatten the nested JSON into a table, profile and clean it, and visualize the results. Milestone 2 adds engineered features, a baseline model that predicts population, an interactive Streamlit dashboard and a final report ([report/final_report.pdf](report/final_report.pdf)).
 
 ## Pipeline
 
@@ -18,9 +18,17 @@ data/interim/countries_flat.csv        254 rows × 15 columns, one row per count
         │  src/clean.py
         ▼
 data/clean/countries_clean.csv         254 rows × 21 columns
-        │  src/visualize.py
+        │  src/visualize.py  ──►  figures/   (5 charts)
+        │  src/features.py
         ▼
-figures/                               5 charts
+data/features/countries_features.csv   254 rows × 28 columns
+        │  src/model.py
+        ▼
+data/model/predictions.csv + model.joblib
+        │  src/report_figures.py  ──►  report/figures/
+        │  src/dashboard.py       ──►  interactive dashboard
+        ▼
+report/final_report.pdf
 ```
 
 | Step | Script | What it does | Log |
@@ -30,6 +38,10 @@ figures/                               5 charts
 | 4 | `src/profiling.py` | Missing values, duplicates, summary statistics, region counts and IQR outliers | [04-profiling](what-is-done/04-profiling.md) |
 | 5 | `src/clean.py` | Fills or labels missing values, adds flags and density, checks the result | [05-cleaning](what-is-done/05-cleaning.md) |
 | 6 | `src/visualize.py` | Creates the 5 charts | [06-visualization](what-is-done/06-visualization.md) |
+| 7 | `src/features.py` | Adds latitude and 6 engineered features | [07-features](what-is-done/07-features.md) |
+| 8 | `src/model.py` | Linear regression that predicts log10(population), 80/20 train/test split | [08-model](what-is-done/08-model.md) |
+| 9 | `src/dashboard.py` | Interactive Streamlit dashboard: map, table, 4 charts, model output | [09-dashboard](what-is-done/09-dashboard.md) |
+| 10 | `src/report_figures.py`, `report/final_report.html` | Report figures and the final PDF report | [10-report](what-is-done/10-report.md) |
 
 ## Project structure
 
@@ -39,7 +51,10 @@ DE-project/
 ├── data/
 │   ├── raw/             untouched API response + extraction metadata
 │   ├── interim/         subset JSON and flat CSV
-│   └── clean/           final clean CSV
+│   ├── clean/           final clean CSV
+│   ├── features/        clean data + engineered features
+│   └── model/           predictions and the saved model
+├── report/              final report (PDF + HTML), report figures, dashboard screenshots
 ├── report/profiling/    profiling tables (CSV) and charts
 ├── figures/             final visualizations
 ├── what-is-done/        a log per step: what was done, decisions, results
@@ -68,7 +83,12 @@ DE-project/
    python src/profiling.py
    python src/clean.py
    python src/visualize.py
+   python src/features.py
+   python src/model.py
+   python src/report_figures.py
+   streamlit run src/dashboard.py
    ```
+   The dashboard opens at <http://localhost:8501>. Its world map loads the country shapes from the internet.
 
 The raw snapshot is included in the repo, so you can start at `flatten.py` without an API key. Every result in the logs comes from this snapshot.
 
@@ -111,6 +131,24 @@ The raw snapshot is included in the repo, so you can start at `flatten.py` witho
 | ![Language diversity](figures/05_language_diversity_bar_chart.png) | |
 
 Each chart is explained in [what-is-done/06-visualization.md](what-is-done/06-visualization.md).
+
+## Milestone 2: features, model and dashboard
+
+**Engineered features** (`data/features/countries_features.csv`):
+
+| Column | Description |
+|---|---|
+| `latitude` | Latitude from the raw JSON |
+| `log_area` | log10 of the area in km² |
+| `distance_from_equator` | Absolute latitude (0 = equator, 90 = pole) |
+| `is_multilingual` | More than one official language |
+| `has_land_border` | At least one land neighbour |
+| `population_size` | Small (<1M), Medium (1–10M), Large (10–100M), Very Large (>100M) |
+| `region_population_share` | Percent of its region's population |
+
+**Model:** linear regression on log10(population) with `log_area`, `distance_from_equator`, `is_multilingual`, `border_count` and region. Test set (51 countries): **R² 0.89**, typical miss ×2.5. The mean R² over 50 different splits is 0.84.
+
+**Dashboard:** `streamlit run src/dashboard.py`. It has four tabs: an overview with a map and a searchable table, four interactive charts, the model (real vs predicted, coefficients, a country picker and an own-values form), and data & ethics.
 
 ## AI usage
 

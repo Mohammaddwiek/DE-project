@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Countries of the World – Final Report</title>
+<style>
+  @page { size: A4; margin: 18mm 17mm 18mm 17mm; }
+  body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5pt; line-height: 1.5; color: #191919; margin: 0; }
+  h1 { font-size: 22pt; margin: 0 0 4px; }
+  h2 { font-size: 14pt; margin: 22px 0 6px; padding-bottom: 3px; border-bottom: 2px solid #257de0; break-after: avoid; }
+  h3 { font-size: 11.5pt; margin: 14px 0 4px; break-after: avoid; }
+  p { margin: 5px 0 8px; }
+  .meta { color: #666666; margin-bottom: 14px; }
+  .summary { background: #f2f7fd; border-left: 4px solid #257de0; padding: 8px 12px; margin: 10px 0 4px; }
+  table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 9.5pt; break-inside: avoid; }
+  th, td { border-bottom: 1px solid #dddddd; padding: 4px 6px; text-align: left; vertical-align: top; }
+  th { background: #f4f4f4; font-weight: 600; }
+  td.num, th.num { text-align: right; }
+  code { font-family: Consolas, monospace; font-size: 9pt; background: #f4f4f4; padding: 0 3px; border-radius: 3px; }
+  figure { margin: 8px 0 12px; text-align: center; break-inside: avoid; }
+  figure img { max-width: 100%; }
+  figure.half img { max-width: 78%; }
+  figure.small img { max-width: 55%; }
+  figcaption { font-size: 9pt; color: #666666; margin-top: 3px; }
+  .pagebreak { break-before: page; }
+  .pipeline { font-family: Consolas, monospace; font-size: 9pt; background: #f8f8f8; padding: 8px 10px; border-radius: 4px; }
+  ul { margin: 4px 0 8px; padding-left: 20px; }
+  li { margin: 2px 0; }
+</style>
+</head>
+<body>
+
+<h1>Countries of the World</h1>
+<div class="meta">Data Engineering – Milestone 2 Final Report · Mohammad Dwiek and Maen Hirzallah · 31 December 2026<br>
+Repository: https://github.com/Mohammaddwiek/DE-project</div>
+
+<div class="summary">
+<b>Summary.</b> We extended our REST Countries pipeline with six engineered features, a linear regression model and an interactive Streamlit dashboard. The model predicts a country's population from its area, location, borders, languages and region. On 51 test countries it reaches <b>R² = 0.89</b> (0.84 on average over 50 different splits), and it places 75% of test countries in the correct population-size group. Area is by far the strongest predictor: ten times more area means about 4.7 times more people.
+</div>
+
+<h2>1. Data and pipeline</h2>
+<p>All data comes from the <b>REST Countries API (v5)</b>, read on 9 November 2026: 254 countries and territories. Milestone 1 flattened, profiled and cleaned this data into <code>data/clean/countries_clean.csv</code> (254 rows × 21 columns). Milestone 2 adds three steps:</p>
+<div class="pipeline">
+REST Countries API → extract.py → flatten.py → profiling.py → clean.py → <b>features.py → model.py → dashboard.py</b><br>
+data/clean/countries_clean.csv → <b>data/features/countries_features.csv</b> (254 × 28) → <b>data/model/predictions.csv</b> + <b>model.joblib</b>
+</div>
+<p>Every CSV is read with <code>keep_default_na=False, na_values=[""]</code>, because otherwise pandas turns Namibia's country code <code>"NA"</code> into a missing value.</p>
+
+<h2>2. Engineered features</h2>
+<p><code>src/features.py</code> adds one field from the raw JSON (<code>latitude</code>) and creates six new features. The join on country name uses <code>validate="one_to_one"</code>, so a duplicate name would stop the script.</p>
+<table>
+<tr><th>Feature</th><th>How it is calculated</th><th>Why it is useful</th></tr>
+<tr><td><code>log_area</code></td><td><code>log10(area_km2)</code></td><td>Area is very skewed (skewness 5.9). On a log scale each step of 1 means 10× bigger, so huge and tiny countries can be compared.</td></tr>
+<tr><td><code>distance_from_equator</code></td><td>Absolute value of the latitude</td><td>North and south count the same: 0° = equator, 90° = pole.</td></tr>
+<tr><td><code>is_multilingual</code></td><td><code>language_count &gt; 1</code></td><td>Marks the 100 places with more than one official language.</td></tr>
+<tr><td><code>has_land_border</code></td><td><code>border_count &gt; 0</code></td><td>Separates the 168 places with a land neighbour from the 86 without one, mostly islands.</td></tr>
+<tr><td><code>population_size</code></td><td><code>pd.cut</code> into Small (&lt;1M), Medium (1–10M), Large (10–100M), Very Large (&gt;100M)</td><td>Turns a number into a readable category: 93 / 66 / 79 / 16 places. The lowest bin edge is −1, so the 2 uninhabited islands (population 0) still get a group.</td></tr>
+<tr><td><code>region_population_share</code></td><td>Population ÷ region total × 100</td><td>The weight of a country inside its region. The median country holds only 0.33% of its region.</td></tr>
+</table>
+<p><code>density_per_km2</code> and the count columns (languages, borders, currencies, capitals) already exist from Milestone 1.</p>
+
+<h2>3. Analytical findings</h2>
+<h3>3.1 Population is extremely unequal</h3>
+<p>The mean population is <b>31.8 million</b>, but the median is only <b>4.9 million</b> (skewness 9.5). A few giants (India 1.43 B, China 1.40 B) pull the average up. This is why every chart and the model use a log scale.</p>
+
+<h3>3.2 Area is the strongest single predictor</h3>
+<p>The correlation between <code>log_area</code> and log population is <b>r = 0.81</b>. Bigger countries tend to have more people. The clear exceptions are large but almost empty places: Antarctica (14 million km², 1,300 people), Greenland and Svalbard.</p>
+
+<h3>3.3 Region and borders matter; languages and latitude hardly do</h3>
+<figure class="half"><img src="figures/population_by_region.png" alt="Population by region">
+<figcaption>Figure 1. Population by region (log scale). Each dot is one place; the box shows the middle half.</figcaption></figure>
+<table>
+<tr><th>Region</th><th class="num">Places</th><th class="num">Median population</th></tr>
+<tr><td>Asia</td><td class="num">52</td><td class="num">14.9 M</td></tr>
+<tr><td>Africa</td><td class="num">60</td><td class="num">12.5 M</td></tr>
+<tr><td>Europe</td><td class="num">54</td><td class="num">3.6 M</td></tr>
+<tr><td>Americas</td><td class="num">56</td><td class="num">410 k</td></tr>
+<tr><td>Oceania</td><td class="num">27</td><td class="num">46 k</td></tr>
+<tr><td>Antarctic</td><td class="num">3 (inhabited)</td><td class="num">400</td></tr>
+</table>
+<p>The Americas and Oceania have low medians because they include many small island territories (Caribbean and Pacific islands).</p>
+<figure class="half"><img src="figures/median_population_yes_no.png" alt="Median population yes or no">
+<figcaption>Figure 2. Median population for two engineered yes/no features (log scale).</figcaption></figure>
+<ul>
+<li><b>Land border:</b> places with a land neighbour have a median of <b>10.7 M</b> people, against <b>102 k</b> for places without one, about 100 times fewer. <code>border_count</code> correlates with log population at <b>r = 0.65</b>.</li>
+<li><b>Multilingual:</b> almost no difference (4.95 M against 4.90 M). Having several official languages does not, on its own, mean a bigger country.</li>
+<li><b>Distance from the equator:</b> essentially no relationship (<b>r = −0.05</b>).</li>
+</ul>
+
+<h3>3.4 A few countries dominate their region</h3>
+<p>The United States holds <b>32.6%</b> of the population of the Americas, India <b>30.1%</b> and China <b>29.6%</b> of Asia, and Australia <b>58.0%</b> of Oceania. Antarctica shows 75.1% of its region. That value is technically correct but means little: the whole Antarctic region has only about 1,700 people.</p>
+
+<h2>4. Baseline model</h2>
+<h3>4.1 Setup</h3>
+<table>
+<tr><th>Part</th><th>Choice</th></tr>
+<tr><td>Model</td><td>Linear regression (scikit-learn <code>LinearRegression</code>)</td></tr>
+<tr><td>Target</td><td><code>log10(population)</code>; predictions are converted back with <code>10 ** prediction</code></td></tr>
+<tr><td>Inputs</td><td><code>log_area</code>, <code>distance_from_equator</code>, <code>is_multilingual</code>, <code>border_count</code>, and <code>region</code> as one-hot columns</td></tr>
+<tr><td>Rows</td><td>252 (the 2 uninhabited islands are excluded, because log10(0) does not exist)</td></tr>
+<tr><td>Split</td><td><code>train_test_split</code>: 80% train (201), 20% test (51), <code>random_state=1</code></td></tr>
+</table>
+<p><b>Why log10:</b> population runs from 35 people (Pitcairn Islands) to 1.4 billion. On raw numbers the model would mostly try to fit China and India, and it could predict negative populations. <b>Why density is not an input:</b> density is population ÷ area, so together with area it would give away the answer (data leakage).</p>
+
+<h3>4.2 Results on the test set</h3>
+<table>
+<tr><th>Measure</th><th class="num">Model</th><th class="num">Baseline (always the training mean)</th></tr>
+<tr><td>R² (log10)</td><td class="num"><b>0.890</b></td><td class="num">−0.007</td></tr>
+<tr><td>Mean absolute error (log10)</td><td class="num"><b>0.394</b></td><td class="num">1.281</td></tr>
+<tr><td>Typical miss, as a factor (10<sup>MAE</sup>)</td><td class="num"><b>× 2.5</b></td><td class="num">× 19</td></tr>
+</table>
+<table>
+<tr><th>Prediction within …</th><th class="num">2×</th><th class="num">3×</th><th class="num">5×</th><th class="num">10×</th></tr>
+<tr><td>Share of the 51 test countries</td><td class="num">47%</td><td class="num">71%</td><td class="num">82%</td><td class="num">96%</td></tr>
+</table>
+<p><b>Stability.</b> One split depends on which countries land in the test set. Repeating the split with 50 different random states gives a mean <b>R² of 0.84</b> (range 0.69–0.90, standard deviation 0.04). Our split is on the lucky side, so 0.84 is the fairer figure. Using area alone gives R² = 0.78 on our test set, so the other inputs add about 0.1.</p>
+
+<div style="display:flex; gap:12px; align-items:flex-start; break-inside: avoid;">
+<figure style="flex:1.45"><img src="figures/model_actual_vs_predicted.png" alt="Real vs predicted population">
+<figcaption>Figure 3. Real vs predicted population (log–log). Dashed: perfect prediction; dotted: within a factor of 2.</figcaption></figure>
+<figure style="flex:1"><img src="figures/model_size_groups.png" alt="Population size groups">
+<figcaption>Figure 4. Test countries by real and predicted size group. 38 of 51 (75%) are on the diagonal, and none is more than one group off.</figcaption></figure>
+</div>
+
+<h3>4.3 What the model learned</h3>
+<figure class="half"><img src="figures/model_coefficients.png" alt="Model coefficients">
+<figcaption>Figure 5. Coefficients. The target is log10, so a coefficient of 0.3 means about 2× more people.</figcaption></figure>
+<ul>
+<li><b><code>log_area</code> = 0.675:</b> 10× more area → 10<sup>0.675</sup> ≈ <b>4.7× more people</b>.</li>
+<li><b><code>border_count</code> = 0.036:</b> each extra land neighbour → about 9% more people.</li>
+<li><b><code>is_multilingual</code> = 0.151:</b> about 1.4× more people when area, region and borders are the same.</li>
+<li><b><code>distance_from_equator</code> = −0.024:</b> each 10° further from the equator → about 42% fewer people for the same area.</li>
+<li><b>Region:</b> only the differences between regions can be read. One-hot encoding keeps a column for every region, and those columns always add up to 1 together with the intercept. For the same area, an Asian country is predicted about 10<sup>1.121 − (−0.269)</sup> ≈ <b>25× more populous</b> than an Oceanian one.</li>
+</ul>
+
+<h3>4.4 Biggest misses (test set)</h3>
+<table>
+<tr><th>Under-predicted</th><th class="num">Real</th><th class="num">Predicted</th><th>Over-predicted</th><th class="num">Real</th><th class="num">Predicted</th></tr>
+<tr><td>Bangladesh</td><td class="num">169.8 M</td><td class="num">18.9 M</td><td>Laos</td><td class="num">7.7 M</td><td class="num">45.9 M</td></tr>
+<tr><td>Japan</td><td class="num">122.7 M</td><td class="num">15.8 M</td><td>South Ossetia</td><td class="num">56.5 k</td><td class="num">847 k</td></tr>
+<tr><td>Haiti</td><td class="num">11.9 M</td><td class="num">1.6 M</td><td>Abkhazia</td><td class="num">244 k</td><td class="num">1.4 M</td></tr>
+<tr><td>Dominican Republic</td><td class="num">11.5 M</td><td class="num">1.7 M</td><td>US Minor Outlying Islands</td><td class="num">300</td><td class="num">11.5 k</td></tr>
+</table>
+<p>The model only sees size and location. It cannot see that Bangladesh lies on one of the most fertile river deltas in the world, that Japan and Haiti are densely settled, or that remote islands host only a research station.</p>
+
+<h3>4.5 Limitations</h3>
+<ul>
+<li>A single 80/20 split, so the score varies with the split (0.69–0.90).</li>
+<li>A typical miss is a factor of 2.5, so the model is a baseline, not an exact estimate.</li>
+<li>The model shows association, not cause.</li>
+<li>Region is a political grouping and a model input (see section 6).</li>
+<li>Population figures come from different years and sources inside the API.</li>
+</ul>
+
+<h2>5. Interactive dashboard</h2>
+<p><code>src/dashboard.py</code> is a Streamlit app (<code>streamlit run src/dashboard.py</code>) with plotly charts. The sidebar filters (region, population size and minimum area) apply to the first three tabs.</p>
+<ul>
+<li><b>Overview:</b> key numbers, an <b>interactive world map</b> that can be coloured by seven measures (including the model error), and a <b>searchable, filterable country table</b> with a CSV download.</li>
+<li><b>Charts:</b> four interactive charts with hover details: area vs population (with a region highlight), population by region, a top-10 ranking by a chosen measure, and median population for the yes/no features.</li>
+<li><b>Model:</b> test scores, a <b>real vs predicted</b> chart (train and test), the coefficients, a country picker that compares a country's real and predicted population, and a form where the user enters the area, latitude, region, borders and languages of an imaginary country and gets a population estimate with a realistic range.</li>
+<li><b>Data &amp; ethics:</b> sources, feature descriptions and the ethics paragraph.</li>
+</ul>
+<figure><img src="screenshots/report_overview.png" alt="Dashboard overview tab" style="max-width:78%">
+<figcaption>Figure 6. Overview tab: filters, key numbers, world map and country table.</figcaption></figure>
+<figure><img src="screenshots/report_charts.png" alt="Dashboard charts tab" style="max-width:82%">
+<figcaption>Figure 7. Charts tab: the four interactive charts.</figcaption></figure>
+<figure><img src="screenshots/report_model.png" alt="Dashboard model tab" style="max-width:70%">
+<figcaption>Figure 8. Model tab: scores, country picker, real vs predicted chart, coefficients and the own-values form.</figcaption></figure>
+
+<h2>6. Data ethics</h2>
+<p style="break-inside: avoid;">Country data looks neutral, but it is full of political choices. REST Countries lists 254 "countries and territories", and four of them (Abkhazia, Northern Cyprus, Somaliland and South Ossetia) have no ISO code because most governments do not recognise them. Our map joins on ISO codes, so these four places disappear from it, and Kosovo, which also has no official ISO code, is stored under the placeholder "UNK". The region labels are political too: Cyprus is placed in Europe while Turkey, Georgia and Armenia are in Asia, and all of Russia, including Siberia, counts as Europe. Region is an input to our model, so these choices directly change its predictions: the same country would get a different population estimate if it were labelled differently. The map also draws borders that are disputed in places such as Western Sahara and Kashmir. Finally, the data is a snapshot read on 9 November 2026, and its population figures come from different years and sources, so they should not be read as one exact census. The data describes whole countries, not people, so there is no personal privacy risk. Even so, the way places are named, grouped and left out decides whose data is visible.</p>
+
+<h2>7. AI use</h2>
+<p>The dashboard was built completely using AI. All AI use in this project is documented in the AI logs in <code>ai-logs/</code>.</p>
+
+<h2>8. How to reproduce</h2>
+<div class="pipeline">
+pip install -r requirements.txt<br>
+python src/features.py<br>
+python src/model.py<br>
+python src/report_figures.py<br>
+streamlit run src/dashboard.py
+</div>
+<p>Run every command from the project folder. The world map loads its country shapes from the internet, so the dashboard needs a connection.</p>
+
+</body>
+</html>
